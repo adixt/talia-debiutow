@@ -189,27 +189,67 @@ function renderList() {
   });
 }
 
-async function init() {
-  try {
-    const response = await fetch("./debiuty.json");
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+function validateDeck(data) {
+  const deck = data?.cards;
+  if (!Array.isArray(deck) || deck.length !== 52) return false;
 
-    const data = await response.json();
-    cards = data.cards;
-    reset();
-
-    $("draw").onclick = draw;
-    $("reset").onclick = reset;
-    $("filter").oninput = renderList;
-    $("draw").disabled = false;
-    $("catalog").hidden = false;
-  } catch (error) {
-    console.error(error);
-    $("stage").textContent = "Nie udało się pobrać talii.";
-    $("draw").textContent = "Spróbuj ponownie";
-    $("draw").disabled = false;
-    $("draw").onclick = () => location.reload();
+  const ids = new Set();
+  for (const card of deck) {
+    if (!card || !/^(?:[2-9]|10|[JQKA])$/.test(card.rank) ||
+        !/^[♠♥♦♣]$/.test(card.suit) || !card.name || !card.eco ||
+        !Array.isArray(card.moves) || !card.moves.length ||
+        !card.moves.every(move => typeof move === "string" && move) ||
+        !Array.isArray(card.choices) || card.choices.length < 2 ||
+        card.choices.length > 4 ||
+        !card.choices.every(option => typeof option?.move === "string" &&
+          option.move && (option.label || option.description))) return false;
+    ids.add(card.rank + card.suit);
   }
+  return ids.size === 52;
+}
+
+async function loadDeck() {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 6000);
+  try {
+    const response = await fetch("./debiuty.json", {
+      cache: "no-store",
+      signal: controller.signal,
+    });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    if (!validateDeck(data)) throw new Error("Niepoprawna talia");
+    return data.cards;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function init() {
+  const button = $("draw");
+  button.disabled = true;
+  button.textContent = "Ładowanie talii…";
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      cards = await loadDeck();
+      break;
+    } catch (error) {
+      if (attempt === 0) continue;
+      console.warn("Nie udało się pobrać talii", error);
+      $("stage").textContent = "Nie udało się pobrać talii. Sprawdź połączenie.";
+      button.textContent = "Spróbuj ponownie";
+      button.onclick = init;
+      button.disabled = false;
+      return;
+    }
+  }
+
+  reset();
+  button.onclick = draw;
+  $("reset").onclick = reset;
+  $("filter").oninput = renderList;
+  button.disabled = false;
+  $("catalog").hidden = false;
 }
 
 init();
