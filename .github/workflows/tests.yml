@@ -3,10 +3,10 @@ on:
   push:
   pull_request:
   workflow_dispatch:
-  workflow_run:
-    workflows: ["pages build and deployment"]
-    types: [completed]
-    branches: [main]
+
+concurrency:
+  group: deck-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -30,8 +30,24 @@ jobs:
           python3 -m playwright install --with-deps chromium
       - name: E2E on project subpath
         run: python3 _tests/e2e.py
-      - name: Check published Pages site
-        if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'
+      - name: Verify published files and run E2E on Pages
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         env:
           SITE_URL: https://adixt.github.io/talia-debiutow/
-        run: python3 _tests/e2e.py
+        run: |
+          matches_release() {
+            for file in index.html script.js style.css debiuty.json; do
+              curl -fsS --max-time 10 "${SITE_URL}${file}?rev=${GITHUB_SHA}" |
+                cmp -s "$file" - || return 1
+            done
+          }
+          for attempt in {1..18}; do
+            if matches_release; then
+              python3 _tests/e2e.py
+              exit 0
+            fi
+            echo "Waiting for Pages to publish $file ($attempt/18)"
+            sleep 10
+          done
+          echo "::error::Pages does not serve the expected $file"
+          exit 1
