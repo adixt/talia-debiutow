@@ -73,7 +73,7 @@
           "label": "Wariant Steinitza",
           "lichess": "French Defense: Classical Variation, Steinitz Variation",
           "eco": "C11",
-          "plan": "Pion e5 wypędza skoczka i daje białym więcej miejsca. Po Sd7 wzmocnij d4, bo czarne mogą uderzyć pionem c5."
+          "plan": "Pion e5 wypędza skoczka i daje białym więcej miejsca. Po Sfd7 wzmocnij d4, bo czarne mogą uderzyć pionem c5."
         },
         {
           "move": "exd5",
@@ -158,7 +158,7 @@
         {
           "move": "Bg2",
           "description": "Fianchetto gońca",
-          "plan": "Goniec wzmacnia obronę e4. Po d3 i f4 możesz rozpocząć atak na skrzydle królewskim, pilnując pola d4."
+          "plan": "Goniec wzmacnia obronę e4. Przygotuj d3 i f4, by zaatakować na skrzydle królewskim, uważając na wejście czarnego skoczka na d4."
         },
         {
           "move": "d3",
@@ -246,7 +246,7 @@
         {
           "move": "Bd3",
           "description": "Goniec na przekątnej b1–h7",
-          "plan": "Goniec celuje w h7 i zwalnia pole do roszady. Po Sc6 i Sb4 pilnuj gońca na d3."
+          "plan": "Goniec celuje w h7 i zwalnia pole do roszady. Po Sc6 uważaj na manewr Sb4 z atakiem na gońca d3."
         },
         {
           "move": "c4",
@@ -878,7 +878,7 @@
           "label": "Wariant wymienny",
           "lichess": "Queen's Gambit Declined: Exchange Variation",
           "eco": "D35",
-          "plan": "Po exd5 białe mogą ruszyć pionem b do b5, żeby osłabić pionka c6. Zanim zaczniesz ten plan, zabezpiecz króla przed kontrą w centrum.",
+          "plan": "Jeśli po exd5 czarne zagrają c6, białe mogą ruszyć pionem b do b5, żeby osłabić pionka c6. Zanim zaczniesz ten plan, zabezpiecz króla przed kontrą w centrum.",
           "planSource": "https://lichess.org/video/G2F8inwFmk0"
         },
         {
@@ -1012,7 +1012,7 @@
         {
           "move": "e3",
           "description": "Otwarcie drogi gońcowi f1",
-          "plan": "Pion e3 osłania d4 i gońca f4. Po c5 i Hb6 pilnuj b2, bo goniec z f4 już go nie broni."
+          "plan": "Pion e3 osłania d4 i gońca f4. Po c5 uważaj na Hb6 z atakiem na b2, bo goniec z f4 już go nie broni."
         },
         {
           "move": "Nbd2",
