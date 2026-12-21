@@ -1,0 +1,1484 @@
+{
+  "source": "https://github.com/lichess-org/chess-openings/tree/48a8c0e733facfdc9a3723fe882e51ec28014074",
+  "selection": "Stockfish 11, MultiPV, głębokość 16. Dodatkowe nazwane ruchy do 30 cp od najlepszego spośród porównanych. Zachowano pierwotne pary.",
+  "cards": [
+    {
+      "rank": "2",
+      "suit": "♠",
+      "name": "Obrona Caro-Kann",
+      "eco": "B15",
+      "moves": [
+        "e4",
+        "c6",
+        "d4",
+        "d5",
+        "Nc3",
+        "dxe4",
+        "Nxe4"
+      ],
+      "choices": [
+        {
+          "move": "Bf5",
+          "label": "Wariant klasyczny",
+          "lichess": "Caro-Kann Defense: Classical Variation",
+          "eco": "B18"
+        },
+        {
+          "move": "Nf6",
+          "description": "Atak na skoczka e4"
+        },
+        {
+          "move": "Nd7",
+          "label": "Wariant Karpowa",
+          "lichess": "Caro-Kann Defense: Karpov Variation",
+          "eco": "B17"
+        },
+        {
+          "move": "h6",
+          "label": "Wariant fiński",
+          "lichess": "Caro-Kann Defense: Finnish Variation",
+          "eco": "B16"
+        }
+      ]
+    },
+    {
+      "rank": "3",
+      "suit": "♠",
+      "name": "Obrona francuska – klasyczna",
+      "eco": "C11",
+      "moves": [
+        "e4",
+        "e6",
+        "d4",
+        "d5",
+        "Nc3",
+        "Nf6"
+      ],
+      "choices": [
+        {
+          "move": "Bg5",
+          "label": "Wariant klasyczny z Gg5",
+          "lichess": "French Defense: Classical, 4. Bg5",
+          "eco": "C12"
+        },
+        {
+          "move": "e5",
+          "label": "Wariant Steinitza",
+          "lichess": "French Defense: Classical Variation, Steinitz Variation",
+          "eco": "C11"
+        },
+        {
+          "move": "exd5",
+          "label": "Opóźniony wariant wymienny",
+          "lichess": "French Defense: Classical Variation, Delayed Exchange Variation",
+          "eco": "C11"
+        }
+      ]
+    },
+    {
+      "rank": "4",
+      "suit": "♠",
+      "name": "Obrona skandynawska",
+      "eco": "B01",
+      "moves": [
+        "e4",
+        "d5",
+        "exd5",
+        "Qxd5",
+        "Nc3",
+        "Qa5"
+      ],
+      "choices": [
+        {
+          "move": "d4",
+          "description": "Zajęcie centrum"
+        },
+        {
+          "move": "Nf3",
+          "description": "Rozwój skoczka"
+        }
+      ]
+    },
+    {
+      "rank": "5",
+      "suit": "♠",
+      "name": "Obrona sycylijska – otwarta",
+      "eco": "B54",
+      "moves": [
+        "e4",
+        "c5",
+        "Nf3",
+        "d6",
+        "d4",
+        "cxd4"
+      ],
+      "choices": [
+        {
+          "move": "Nxd4",
+          "description": "Odbicie skoczkiem"
+        },
+        {
+          "move": "Qxd4",
+          "label": "Wariant Czechowera",
+          "lichess": "Sicilian Defense: Chekhover Variation",
+          "eco": "B53"
+        }
+      ]
+    },
+    {
+      "rank": "6",
+      "suit": "♠",
+      "name": "Obrona sycylijska – zamknięta",
+      "eco": "B23",
+      "moves": [
+        "e4",
+        "c5",
+        "Nc3",
+        "Nc6",
+        "g3",
+        "g6"
+      ],
+      "choices": [
+        {
+          "move": "Bg2",
+          "description": "Fianchetto gońca"
+        },
+        {
+          "move": "d3",
+          "description": "Wsparcie piona e4"
+        }
+      ]
+    },
+    {
+      "rank": "7",
+      "suit": "♠",
+      "name": "Obrona sycylijska – wariant Alapina",
+      "eco": "B22",
+      "moves": [
+        "e4",
+        "c5",
+        "c3",
+        "Nf6",
+        "e5",
+        "Nd5"
+      ],
+      "choices": [
+        {
+          "move": "d4",
+          "description": "Zajęcie centrum"
+        },
+        {
+          "move": "Nf3",
+          "description": "Rozwój skoczka"
+        }
+      ]
+    },
+    {
+      "rank": "8",
+      "suit": "♠",
+      "name": "Obrona francuska – wariant awansowy",
+      "eco": "C02",
+      "moves": [
+        "e4",
+        "e6",
+        "d4",
+        "d5",
+        "e5",
+        "c5"
+      ],
+      "choices": [
+        {
+          "move": "c3",
+          "description": "Podparcie centrum"
+        },
+        {
+          "move": "Nf3",
+          "label": "System Nimzowitscha",
+          "lichess": "French Defense: Advance Variation, Nimzowitsch System",
+          "eco": "C02"
+        }
+      ]
+    },
+    {
+      "rank": "9",
+      "suit": "♠",
+      "name": "Obrona francuska – wariant wymienny",
+      "eco": "C01",
+      "moves": [
+        "e4",
+        "e6",
+        "d4",
+        "d5",
+        "exd5",
+        "exd5"
+      ],
+      "choices": [
+        {
+          "move": "Nf3",
+          "description": "Rozwój skoczka"
+        },
+        {
+          "move": "Bd3",
+          "description": "Goniec na przekątnej b1–h7"
+        },
+        {
+          "move": "c4",
+          "label": "Wariant Monte Carlo",
+          "lichess": "French Defense: Exchange Variation, Monte Carlo Variation",
+          "eco": "C01"
+        }
+      ]
+    },
+    {
+      "rank": "10",
+      "suit": "♠",
+      "name": "Caro-Kann – wariant awansowy",
+      "eco": "B12",
+      "moves": [
+        "e4",
+        "c6",
+        "d4",
+        "d5",
+        "e5",
+        "Bf5"
+      ],
+      "choices": [
+        {
+          "move": "Nf3",
+          "label": "Wariant Shorta",
+          "lichess": "Caro-Kann Defense: Advance Variation, Short Variation",
+          "eco": "B12"
+        },
+        {
+          "move": "Nc3",
+          "label": "Atak van der Wiela",
+          "lichess": "Caro-Kann Defense: Advance Variation, Van der Wiel Attack",
+          "eco": "B12"
+        },
+        {
+          "move": "h4",
+          "label": "Wariant Tala",
+          "lichess": "Caro-Kann Defense: Advance Variation, Tal Variation",
+          "eco": "B12"
+        },
+        {
+          "move": "Ne2",
+          "label": "Wariant Bronsteina",
+          "lichess": "Caro-Kann Defense: Advance Variation, Bronstein Variation",
+          "eco": "B12"
+        }
+      ]
+    },
+    {
+      "rank": "J",
+      "suit": "♠",
+      "name": "Caro-Kann – wariant wymienny",
+      "eco": "B13",
+      "moves": [
+        "e4",
+        "c6",
+        "d4",
+        "d5",
+        "exd5",
+        "cxd5"
+      ],
+      "choices": [
+        {
+          "move": "Bd3",
+          "description": "Goniec na przekątnej b1–h7"
+        },
+        {
+          "move": "Nf3",
+          "description": "Rozwój skoczka"
+        },
+        {
+          "move": "c4",
+          "label": "Atak Panowa",
+          "lichess": "Caro-Kann Defense: Panov Attack",
+          "eco": "B13"
+        }
+      ]
+    },
+    {
+      "rank": "Q",
+      "suit": "♠",
+      "name": "Obrona Alechina",
+      "eco": "B03",
+      "moves": [
+        "e4",
+        "Nf6",
+        "e5",
+        "Nd5",
+        "d4",
+        "d6"
+      ],
+      "choices": [
+        {
+          "move": "Nf3",
+          "label": "Wariant nowoczesny",
+          "lichess": "Alekhine Defense: Modern Variation",
+          "eco": "B04"
+        },
+        {
+          "move": "c4",
+          "description": "Atak na skoczka d5"
+        }
+      ]
+    },
+    {
+      "rank": "K",
+      "suit": "♠",
+      "name": "Obrona nowoczesna",
+      "eco": "B06",
+      "moves": [
+        "e4",
+        "g6",
+        "d4",
+        "Bg7",
+        "Nc3",
+        "d6"
+      ],
+      "choices": [
+        {
+          "move": "Be3",
+          "description": "Rozwój gońca"
+        },
+        {
+          "move": "f4",
+          "label": "Atak pseudoaustriacki",
+          "lichess": "Modern Defense: Pseudo-Austrian Attack",
+          "eco": "B06"
+        },
+        {
+          "move": "Nf3",
+          "label": "Wariant dwóch skoczków",
+          "lichess": "Modern Defense: Two Knights Variation",
+          "eco": "B06"
+        }
+      ]
+    },
+    {
+      "rank": "A",
+      "suit": "♠",
+      "name": "Gambit Smitha-Morry",
+      "eco": "B21",
+      "moves": [
+        "e4",
+        "c5",
+        "d4",
+        "cxd4",
+        "c3",
+        "dxc3",
+        "Nxc3"
+      ],
+      "choices": [
+        {
+          "move": "Nc6",
+          "description": "Kontrola pola d4"
+        },
+        {
+          "move": "e6",
+          "description": "Kontrola pola d5"
+        }
+      ]
+    },
+    {
+      "rank": "2",
+      "suit": "♥",
+      "name": "Partia włoska – Giuoco Piano",
+      "eco": "C50",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bc4",
+        "Bc5"
+      ],
+      "choices": [
+        {
+          "move": "c3",
+          "label": "Wariant klasyczny",
+          "lichess": "Italian Game: Classical Variation",
+          "eco": "C53"
+        },
+        {
+          "move": "d3",
+          "label": "Giuoco Pianissimo",
+          "lichess": "Italian Game: Giuoco Pianissimo",
+          "eco": "C50"
+        },
+        {
+          "move": "b4",
+          "label": "Gambit Evansa",
+          "lichess": "Italian Game: Evans Gambit",
+          "eco": "C51"
+        }
+      ]
+    },
+    {
+      "rank": "3",
+      "suit": "♥",
+      "name": "Partia włoska – obrona dwóch skoczków",
+      "eco": "C55",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bc4",
+        "Nf6"
+      ],
+      "choices": [
+        {
+          "move": "Ng5",
+          "label": "Atak skoczkiem",
+          "lichess": "Italian Game: Two Knights Defense, Knight Attack",
+          "eco": "C57"
+        },
+        {
+          "move": "d3",
+          "label": "Nowoczesny debiut gońca",
+          "lichess": "Italian Game: Two Knights Defense, Modern Bishop's Opening",
+          "eco": "C55"
+        },
+        {
+          "move": "d4",
+          "label": "Wariant otwarty",
+          "lichess": "Italian Game: Two Knights Defense, Open Variation",
+          "eco": "C56"
+        },
+        {
+          "move": "Nc3",
+          "label": "Cztery skoczki – wariant włoski",
+          "lichess": "Four Knights Game: Italian Variation",
+          "eco": "C47"
+        }
+      ]
+    },
+    {
+      "rank": "4",
+      "suit": "♥",
+      "name": "Partia hiszpańska",
+      "eco": "C70",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Bb5",
+        "a6"
+      ],
+      "choices": [
+        {
+          "move": "Ba4",
+          "description": "Odwrót gońca"
+        },
+        {
+          "move": "Bxc6",
+          "label": "Wariant wymienny",
+          "lichess": "Ruy Lopez: Exchange Variation",
+          "eco": "C68"
+        }
+      ]
+    },
+    {
+      "rank": "5",
+      "suit": "♥",
+      "name": "Partia szkocka",
+      "eco": "C45",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "d4",
+        "exd4"
+      ],
+      "choices": [
+        {
+          "move": "Nxd4",
+          "description": "Odbicie skoczkiem"
+        },
+        {
+          "move": "Bc4",
+          "label": "Gambit szkocki",
+          "lichess": "Scotch Game: Scotch Gambit",
+          "eco": "C44"
+        }
+      ]
+    },
+    {
+      "rank": "6",
+      "suit": "♥",
+      "name": "Partia czterech skoczków",
+      "eco": "C47",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "Nc3",
+        "Nf6"
+      ],
+      "choices": [
+        {
+          "move": "Bb5",
+          "label": "Wariant hiszpański",
+          "lichess": "Four Knights Game: Spanish Variation",
+          "eco": "C48"
+        },
+        {
+          "move": "d4",
+          "label": "Wariant szkocki",
+          "lichess": "Four Knights Game: Scotch Variation",
+          "eco": "C47"
+        },
+        {
+          "move": "Bc4",
+          "label": "Wariant włoski",
+          "lichess": "Four Knights Game: Italian Variation",
+          "eco": "C47"
+        },
+        {
+          "move": "a3",
+          "label": "Wariant Gunsberga",
+          "lichess": "Four Knights Game: Gunsberg Variation",
+          "eco": "C47"
+        }
+      ]
+    },
+    {
+      "rank": "7",
+      "suit": "♥",
+      "name": "Partia wiedeńska",
+      "eco": "C29",
+      "moves": [
+        "e4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "f4",
+        "d5"
+      ],
+      "choices": [
+        {
+          "move": "fxe5",
+          "description": "Bicie z atakiem na skoczka"
+        },
+        {
+          "move": "d3",
+          "label": "Wariant Steinitza",
+          "lichess": "Vienna Game: Vienna Gambit, Steinitz Variation",
+          "eco": "C29"
+        }
+      ]
+    },
+    {
+      "rank": "8",
+      "suit": "♥",
+      "name": "Gambit królewski",
+      "eco": "C34",
+      "moves": [
+        "e4",
+        "e5",
+        "f4",
+        "exf4",
+        "Nf3",
+        "g5"
+      ],
+      "choices": [
+        {
+          "move": "h4",
+          "description": "Atak na piona g5"
+        },
+        {
+          "move": "Bc4",
+          "description": "Nacisk na f7"
+        }
+      ]
+    },
+    {
+      "rank": "9",
+      "suit": "♥",
+      "name": "Obrona rosyjska (Petrowa)",
+      "eco": "C42",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nf6",
+        "Nxe5",
+        "d6"
+      ],
+      "choices": [
+        {
+          "move": "Nf3",
+          "description": "Powrót skoczka"
+        },
+        {
+          "move": "Nc4",
+          "label": "Atak Paulsena",
+          "lichess": "Petrov's Defense: Paulsen Attack",
+          "eco": "C42"
+        }
+      ]
+    },
+    {
+      "rank": "10",
+      "suit": "♥",
+      "name": "Obrona Philidora",
+      "eco": "C41",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "d6",
+        "d4",
+        "exd4"
+      ],
+      "choices": [
+        {
+          "move": "Nxd4",
+          "label": "Wariant wymienny",
+          "lichess": "Philidor Defense: Exchange Variation",
+          "eco": "C41"
+        },
+        {
+          "move": "Qxd4",
+          "description": "Odbicie hetmanem"
+        },
+        {
+          "move": "Bc4",
+          "label": "Gambit Morphy’ego",
+          "lichess": "Philidor Defense: Morphy Gambit",
+          "eco": "C41"
+        },
+        {
+          "move": "c3",
+          "label": "Gambit Birda",
+          "lichess": "Philidor Defense: Bird Gambit",
+          "eco": "C41"
+        }
+      ]
+    },
+    {
+      "rank": "J",
+      "suit": "♥",
+      "name": "Debiut gońca",
+      "eco": "C24",
+      "moves": [
+        "e4",
+        "e5",
+        "Bc4",
+        "Nf6",
+        "d3",
+        "Nc6"
+      ],
+      "choices": [
+        {
+          "move": "Nc3",
+          "label": "Hybryda wiedeńska",
+          "lichess": "Bishop's Opening: Vienna Hybrid",
+          "eco": "C24"
+        },
+        {
+          "move": "Nf3",
+          "label": "Nowoczesny debiut gońca",
+          "lichess": "Italian Game: Two Knights Defense, Modern Bishop's Opening",
+          "eco": "C55"
+        }
+      ]
+    },
+    {
+      "rank": "Q",
+      "suit": "♥",
+      "name": "Partia centralna",
+      "eco": "C22",
+      "moves": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "Qxd4",
+        "Nc6"
+      ],
+      "choices": [
+        {
+          "move": "Qe3",
+          "label": "Atak Paulsena",
+          "lichess": "Center Game: Paulsen Attack Variation",
+          "eco": "C22"
+        },
+        {
+          "move": "Qa4",
+          "description": "Odwrót hetmana na a4"
+        },
+        {
+          "move": "Qc4",
+          "label": "Wariant Halla",
+          "lichess": "Center Game: Hall Variation",
+          "eco": "C22"
+        }
+      ]
+    },
+    {
+      "rank": "K",
+      "suit": "♥",
+      "name": "Debiut Ponzianiego",
+      "eco": "C44",
+      "moves": [
+        "e4",
+        "e5",
+        "Nf3",
+        "Nc6",
+        "c3",
+        "Nf6"
+      ],
+      "choices": [
+        {
+          "move": "d4",
+          "description": "Uderzenie w centrum"
+        },
+        {
+          "move": "Bb5",
+          "description": "Nacisk na skoczka c6"
+        }
+      ]
+    },
+    {
+      "rank": "A",
+      "suit": "♥",
+      "name": "Gambit duński",
+      "eco": "C21",
+      "moves": [
+        "e4",
+        "e5",
+        "d4",
+        "exd4",
+        "c3",
+        "dxc3"
+      ],
+      "choices": [
+        {
+          "move": "Bc4",
+          "description": "Ofiara drugiego piona"
+        },
+        {
+          "move": "Nxc3",
+          "description": "Odbicie skoczkiem"
+        }
+      ]
+    },
+    {
+      "rank": "2",
+      "suit": "♦",
+      "name": "Gambit hetmański nieprzyjęty",
+      "eco": "D35",
+      "moves": [
+        "d4",
+        "d5",
+        "c4",
+        "e6",
+        "Nc3",
+        "Nf6"
+      ],
+      "choices": [
+        {
+          "move": "Bg5",
+          "label": "Wariant nowoczesny",
+          "lichess": "Queen's Gambit Declined: Modern Variation",
+          "eco": "D50"
+        },
+        {
+          "move": "cxd5",
+          "label": "Wariant wymienny",
+          "lichess": "Queen's Gambit Declined: Exchange Variation",
+          "eco": "D35"
+        },
+        {
+          "move": "Nf3",
+          "label": "Wariant trzech skoczków",
+          "lichess": "Queen's Gambit Declined: Three Knights Variation",
+          "eco": "D37"
+        }
+      ]
+    },
+    {
+      "rank": "3",
+      "suit": "♦",
+      "name": "Obrona Pirca",
+      "eco": "B07",
+      "moves": [
+        "e4",
+        "d6",
+        "d4",
+        "Nf6",
+        "Nc3",
+        "g6"
+      ],
+      "choices": [
+        {
+          "move": "f4",
+          "label": "Atak austriacki",
+          "lichess": "Pirc Defense: Austrian Attack",
+          "eco": "B09"
+        },
+        {
+          "move": "Nf3",
+          "label": "Wariant klasyczny",
+          "lichess": "Pirc Defense: Classical Variation",
+          "eco": "B08"
+        },
+        {
+          "move": "Bg5",
+          "label": "Wariant Byrne’a",
+          "lichess": "Pirc Defense: Byrne Variation",
+          "eco": "B07"
+        },
+        {
+          "move": "Bc4",
+          "label": "System Chołmowa",
+          "lichess": "Pirc Defense: Kholmov System",
+          "eco": "B07"
+        }
+      ]
+    },
+    {
+      "rank": "4",
+      "suit": "♦",
+      "name": "Gambit hetmański przyjęty",
+      "eco": "D20",
+      "moves": [
+        "d4",
+        "d5",
+        "c4",
+        "dxc4",
+        "Nf3",
+        "Nf6"
+      ],
+      "choices": [
+        {
+          "move": "e3",
+          "label": "Wariant normalny",
+          "lichess": "Queen's Gambit Accepted: Normal Variation",
+          "eco": "D25"
+        },
+        {
+          "move": "Nc3",
+          "label": "Wariant Showaltera",
+          "lichess": "Queen's Gambit Accepted: Showalter Variation",
+          "eco": "D24"
+        }
+      ]
+    },
+    {
+      "rank": "5",
+      "suit": "♦",
+      "name": "Obrona słowiańska",
+      "eco": "D11",
+      "moves": [
+        "d4",
+        "d5",
+        "c4",
+        "c6",
+        "Nf3",
+        "Nf6"
+      ],
+      "choices": [
+        {
+          "move": "Nc3",
+          "label": "Wariant trzech skoczków",
+          "lichess": "Slav Defense: Three Knights Variation",
+          "eco": "D15"
+        },
+        {
+          "move": "e3",
+          "label": "Wariant spokojny",
+          "lichess": "Slav Defense: Quiet Variation",
+          "eco": "D11"
+        }
+      ]
+    },
+    {
+      "rank": "6",
+      "suit": "♦",
+      "name": "System londyński",
+      "eco": "D02",
+      "moves": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "Bf4",
+        "e6"
+      ],
+      "choices": [
+        {
+          "move": "e3",
+          "description": "Otwarcie drogi gońcowi f1"
+        },
+        {
+          "move": "Nbd2",
+          "description": "Rozwój skoczka z b1"
+        }
+      ]
+    },
+    {
+      "rank": "7",
+      "suit": "♦",
+      "name": "Obrona królewsko-indyjska",
+      "eco": "E61",
+      "moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "Nc3",
+        "Bg7"
+      ],
+      "choices": [
+        {
+          "move": "e4",
+          "label": "Wariant normalny",
+          "lichess": "King's Indian Defense: Normal Variation",
+          "eco": "E70"
+        },
+        {
+          "move": "Nf3",
+          "description": "Rozwój skoczka"
+        }
+      ]
+    },
+    {
+      "rank": "8",
+      "suit": "♦",
+      "name": "Obrona Nimzowitscha (nimzoindyjska)",
+      "eco": "E20",
+      "moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nc3",
+        "Bb4"
+      ],
+      "choices": [
+        {
+          "move": "e3",
+          "label": "System Rubinsteina",
+          "lichess": "Nimzo-Indian Defense: Rubinstein System",
+          "eco": "E40"
+        },
+        {
+          "move": "Qc2",
+          "label": "Wariant klasyczny",
+          "lichess": "Nimzo-Indian Defense: Classical Variation",
+          "eco": "E32"
+        },
+        {
+          "move": "Bg5",
+          "label": "Wariant leningradzki",
+          "lichess": "Nimzo-Indian Defense: Leningrad Variation",
+          "eco": "E30"
+        },
+        {
+          "move": "g3",
+          "label": "Wariant Romaniszyna",
+          "lichess": "Nimzo-Indian Defense: Romanishin Variation",
+          "eco": "E20"
+        }
+      ]
+    },
+    {
+      "rank": "9",
+      "suit": "♦",
+      "name": "Obrona holenderska",
+      "eco": "A80",
+      "moves": [
+        "d4",
+        "f5",
+        "g3",
+        "Nf6",
+        "Bg2",
+        "g6"
+      ],
+      "choices": [
+        {
+          "move": "Nf3",
+          "description": "Rozwój skoczka"
+        },
+        {
+          "move": "c4",
+          "description": "Nacisk na d5"
+        }
+      ]
+    },
+    {
+      "rank": "10",
+      "suit": "♦",
+      "name": "Stara obrona Benoni",
+      "eco": "A43",
+      "moves": [
+        "d4",
+        "c5",
+        "d5",
+        "Nf6",
+        "c4",
+        "e6"
+      ],
+      "choices": [
+        {
+          "move": "Nc3",
+          "description": "Wsparcie piona d5"
+        },
+        {
+          "move": "Nf3",
+          "description": "Kontrola pola e5"
+        }
+      ]
+    },
+    {
+      "rank": "J",
+      "suit": "♦",
+      "name": "System Jobavy-Londyn",
+      "eco": "D01",
+      "moves": [
+        "d4",
+        "d5",
+        "Nc3",
+        "Nf6",
+        "Bf4",
+        "e6"
+      ],
+      "choices": [
+        {
+          "move": "e3",
+          "description": "Otwarcie drogi gońcowi f1"
+        },
+        {
+          "move": "Nb5",
+          "description": "Nacisk na c7"
+        }
+      ]
+    },
+    {
+      "rank": "Q",
+      "suit": "♦",
+      "name": "System Colle'a",
+      "eco": "D05",
+      "moves": [
+        "d4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "e6"
+      ],
+      "choices": [
+        {
+          "move": "Bd3",
+          "description": "Goniec na przekątnej b1–h7"
+        },
+        {
+          "move": "c3",
+          "description": "Wsparcie piona d4"
+        }
+      ]
+    },
+    {
+      "rank": "K",
+      "suit": "♦",
+      "name": "Obrona Grünfelda",
+      "eco": "D80",
+      "moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "g6",
+        "Nc3",
+        "d5"
+      ],
+      "choices": [
+        {
+          "move": "cxd5",
+          "description": "Wymiana na d5"
+        },
+        {
+          "move": "Nf3",
+          "label": "Wariant trzech skoczków",
+          "lichess": "Grünfeld Defense: Three Knights Variation",
+          "eco": "D90"
+        },
+        {
+          "move": "Bg5",
+          "label": "Wariant sztokholmski",
+          "lichess": "Grünfeld Defense: Stockholm Variation",
+          "eco": "D80"
+        }
+      ]
+    },
+    {
+      "rank": "A",
+      "suit": "♦",
+      "name": "Obrona hetmańsko-indyjska",
+      "eco": "E12",
+      "moves": [
+        "d4",
+        "Nf6",
+        "c4",
+        "e6",
+        "Nf3",
+        "b6"
+      ],
+      "choices": [
+        {
+          "move": "g3",
+          "label": "Wariant fianchetto",
+          "lichess": "Queen's Indian Defense: Fianchetto Variation",
+          "eco": "E15"
+        },
+        {
+          "move": "Nc3",
+          "label": "Wariant Kasparowa",
+          "lichess": "Queen's Indian Defense: Kasparov Variation",
+          "eco": "E12"
+        },
+        {
+          "move": "a3",
+          "label": "Wariant Petrosjana",
+          "lichess": "Queen's Indian Defense: Petrosian Variation",
+          "eco": "E12"
+        },
+        {
+          "move": "Bf4",
+          "label": "Wariant Milesa",
+          "lichess": "Queen's Indian Defense: Miles Variation",
+          "eco": "E12"
+        }
+      ]
+    },
+    {
+      "rank": "2",
+      "suit": "♣",
+      "name": "Partia angielska – odwrócona sycylijska",
+      "eco": "A22",
+      "moves": [
+        "c4",
+        "e5",
+        "Nc3",
+        "Nf6",
+        "g3",
+        "d5"
+      ],
+      "choices": [
+        {
+          "move": "cxd5",
+          "description": "Wymiana na d5"
+        },
+        {
+          "move": "Bg2",
+          "description": "Fianchetto gońca"
+        }
+      ]
+    },
+    {
+      "rank": "3",
+      "suit": "♣",
+      "name": "Partia angielska – symetryczna",
+      "eco": "A30",
+      "moves": [
+        "c4",
+        "c5",
+        "Nc3",
+        "Nc6",
+        "g3",
+        "g6"
+      ],
+      "choices": [
+        {
+          "move": "Bg2",
+          "description": "Fianchetto gońca"
+        },
+        {
+          "move": "Nf3",
+          "description": "Kontrola pola d4"
+        }
+      ]
+    },
+    {
+      "rank": "4",
+      "suit": "♣",
+      "name": "Debiut Rétiego",
+      "eco": "A09",
+      "moves": [
+        "Nf3",
+        "d5",
+        "c4",
+        "e6",
+        "g3",
+        "Nf6"
+      ],
+      "choices": [
+        {
+          "move": "Bg2",
+          "description": "Fianchetto gońca"
+        },
+        {
+          "move": "b3",
+          "description": "Przygotowanie Gb2"
+        }
+      ]
+    },
+    {
+      "rank": "5",
+      "suit": "♣",
+      "name": "Atak Nimzowitscha-Larsena",
+      "eco": "A01",
+      "moves": [
+        "b3",
+        "e5",
+        "Bb2",
+        "Nc6",
+        "e3",
+        "d5"
+      ],
+      "choices": [
+        {
+          "move": "Bb5",
+          "description": "Nacisk na skoczka c6"
+        },
+        {
+          "move": "Nf3",
+          "description": "Nacisk na e5"
+        }
+      ]
+    },
+    {
+      "rank": "6",
+      "suit": "♣",
+      "name": "Debiut Birda",
+      "eco": "A03",
+      "moves": [
+        "f4",
+        "d5",
+        "Nf3",
+        "Nf6",
+        "e3",
+        "g6"
+      ],
+      "choices": [
+        {
+          "move": "b3",
+          "description": "Przygotowanie Gb2"
+        },
+        {
+          "move": "Be2",
+          "description": "Przygotowanie roszady"
+        }
+      ]
+    },
+    {
+      "rank": "7",
+      "suit": "♣",
+      "name": "Debiut polski (Sokolskiego)",
+      "eco": "A00",
+      "moves": [
+        "b4",
+        "e5",
+        "Bb2",
+        "Bxb4",
+        "Bxe5",
+        "Nf6"
+      ],
+      "choices": [
+        {
+          "move": "Nf3",
+          "description": "Rozwój skoczka"
+        },
+        {
+          "move": "c4",
+          "description": "Kontrola pola d5"
+        }
+      ]
+    },
+    {
+      "rank": "8",
+      "suit": "♣",
+      "name": "Debiut węgierski (Benko)",
+      "eco": "A00",
+      "moves": [
+        "g3",
+        "d5",
+        "Bg2",
+        "e5",
+        "d3",
+        "Nc6"
+      ],
+      "choices": [
+        {
+          "move": "Nf3",
+          "description": "Rozwój skoczka królewskiego"
+        },
+        {
+          "move": "Nc3",
+          "description": "Nacisk na d5"
+        }
+      ]
+    },
+    {
+      "rank": "9",
+      "suit": "♣",
+      "name": "Debiut van Geeta",
+      "eco": "A00",
+      "moves": [
+        "Nc3",
+        "d5",
+        "e4",
+        "d4",
+        "Nce2",
+        "e5"
+      ],
+      "choices": [
+        {
+          "move": "Ng3",
+          "description": "Skoczek na g3"
+        },
+        {
+          "move": "d3",
+          "description": "Wsparcie piona e4"
+        }
+      ]
+    },
+    {
+      "rank": "10",
+      "suit": "♣",
+      "name": "Obrona Owena",
+      "eco": "B00",
+      "moves": [
+        "e4",
+        "b6",
+        "d4",
+        "Bb7",
+        "Bd3",
+        "e6"
+      ],
+      "choices": [
+        {
+          "move": "Nf3",
+          "description": "Rozwój skoczka królewskiego"
+        },
+        {
+          "move": "Nc3",
+          "description": "Obrona piona e4"
+        }
+      ]
+    },
+    {
+      "rank": "J",
+      "suit": "♣",
+      "name": "Obrona Nimzowitscha (1.e4 Sc6)",
+      "eco": "B00",
+      "moves": [
+        "e4",
+        "Nc6",
+        "d4",
+        "d5",
+        "Nc3",
+        "dxe4"
+      ],
+      "choices": [
+        {
+          "move": "d5",
+          "label": "Gambit berliński",
+          "lichess": "Van Geet Opening: Berlin Gambit",
+          "eco": "B00"
+        },
+        {
+          "move": "Be3",
+          "description": "Rozwój gońca"
+        }
+      ]
+    },
+    {
+      "rank": "Q",
+      "suit": "♣",
+      "name": "Gambit Englunda",
+      "eco": "A40",
+      "moves": [
+        "d4",
+        "e5",
+        "dxe5",
+        "Nc6",
+        "Nf3",
+        "Qe7"
+      ],
+      "choices": [
+        {
+          "move": "Bf4",
+          "description": "Obrona piona e5"
+        },
+        {
+          "move": "Nc3",
+          "description": "Rozwój skoczka"
+        }
+      ]
+    },
+    {
+      "rank": "K",
+      "suit": "♣",
+      "name": "Gambit Blackmara-Diemera",
+      "eco": "D00",
+      "moves": [
+        "d4",
+        "d5",
+        "e4",
+        "dxe4",
+        "Nc3",
+        "Nf6"
+      ],
+      "choices": [
+        {
+          "move": "f3",
+          "description": "Atak na piona e4"
+        },
+        {
+          "move": "Bg5",
+          "label": "Gambit von Popiela",
+          "lichess": "Blackmar-Diemer Gambit: von Popiel Gambit",
+          "eco": "D00"
+        },
+        {
+          "move": "Be3",
+          "label": "Gambit Rasy–Studiera",
+          "lichess": "Blackmar-Diemer Gambit: Rasa-Studier Gambit",
+          "eco": "D00"
+        }
+      ]
+    },
+    {
+      "rank": "A",
+      "suit": "♣",
+      "name": "Atak Trompowskiego",
+      "eco": "A45",
+      "moves": [
+        "d4",
+        "Nf6",
+        "Bg5",
+        "Ne4",
+        "Bf4",
+        "d5"
+      ],
+      "choices": [
+        {
+          "move": "e3",
+          "description": "Otwarcie drogi gońcowi f1"
+        },
+        {
+          "move": "f3",
+          "description": "Atak na skoczka e4"
+        }
+      ]
+    }
+  ]
+}
