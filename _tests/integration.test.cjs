@@ -37,3 +37,19 @@ test("complete deck draws without replacement and resets", async () => {
   get("reset").onclick();
   assert.equal(get("counter").textContent, "52 / 52 kart");
 });
+
+test("hung requests time out and manual retry restores the catalog", async () => {
+  let online = false;
+  const { get, ready } = app(async (_, { signal }) => {
+    if (online) return new Response(deck);
+    return new Promise((_, reject) => {
+      signal.addEventListener("abort", () => reject(signal.reason));
+    });
+  }, { setTimeout: fn => setTimeout(fn, 5) });
+  await ready;
+  assert.equal(get("draw").textContent, "Spróbuj ponownie");
+  online = true;
+  await get("draw").onclick();
+  assert.equal(get("catalog").hidden, false);
+  assert.equal(get("draw").textContent, "WYLOSUJ KARTĘ");
+});
