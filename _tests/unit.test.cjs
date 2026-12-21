@@ -27,3 +27,13 @@ test("Polish notation and move numbers", () => {
   assert.match(context.choiceButton({ move: "Nf3" }, 0, "4."), />4.Sf3</);
   assert.match(context.choiceButton({ move: "Bf5" }, 1, "4..."), />4...Gf5</);
 });
+
+test("every continuation has a distinct, concise plan on its card", () => {
+  for (const card of deck.cards) {
+    const plans = card.choices.map(option => option.plan);
+    assert.equal(new Set(plans).size, plans.length);
+    for (const plan of plans) {
+      assert.match(plan, /^[^.?!]+[.?!]( [^.?!]+[.?!]){0,2}$/u);
+    }
+  }
+});

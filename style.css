@@ -121,7 +121,7 @@ button:focus-visible, select:focus-visible, summary:focus-visible, input:focus-v
   display: grid;
   grid-template-columns: 158px minmax(0,1fr);
   align-items: center;
-  gap: clamp(16px,5vw,36px);
+  column-gap: clamp(16px,5vw,36px);
 }
 
 .playing {
@@ -299,6 +299,25 @@ h1 {
   color: #173b35;
 }
 
+.feedback {
+  grid-column: 2;
+  max-width: 420px;
+}
+
+.plan {
+  margin: 6px 0 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--gold);
+  color: var(--cream);
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.plan:empty {
+  display: none;
+}
+
 .chosen {
   margin-top: 7px;
   min-height: 18px;
@@ -437,8 +456,13 @@ h1 {
 
   .result {
     grid-template-columns: 100px minmax(0,1fr);
-    gap: 12px;
+    gap: 0 12px;
     align-items: start;
+  }
+
+  .feedback {
+    grid-column: 1 / -1;
+    max-width: none;
   }
 
   .corner {

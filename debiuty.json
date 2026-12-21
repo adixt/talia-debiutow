@@ -21,23 +21,29 @@
           "move": "Bf5",
           "label": "Wariant klasyczny",
           "lichess": "Caro-Kann Defense: Classical Variation",
-          "eco": "B18"
+          "eco": "B18",
+          "plan": "Goniec atakuje skoczka e4, zanim ruch e6 zamknie mu drogę. Po Sg3 wycofaj go na g6 i przygotuj się na h4–h5.",
+          "planSource": "https://lichess.org/video/86onnhhKHMg"
         },
         {
           "move": "Nf6",
-          "description": "Atak na skoczka e4"
+          "description": "Atak na skoczka e4",
+          "plan": "Skoczek naciska na e4. Po Sxf6+ wybierz między biciem pionem e, które otwiera drogę gońcowi f8, a biciem pionem g, które otwiera linię g."
         },
         {
           "move": "Nd7",
           "label": "Wariant Karpowa",
           "lichess": "Caro-Kann Defense: Karpov Variation",
-          "eco": "B17"
+          "eco": "B17",
+          "plan": "Skoczek d7 przygotowuje Sf6, żeby po wymianie na f6 odbić figurą. Uważaj na Sg5 z naciskiem na f7.",
+          "planSource": "https://lichess.org/video/86onnhhKHMg"
         },
         {
           "move": "h6",
           "label": "Wariant fiński",
           "lichess": "Caro-Kann Defense: Finnish Variation",
-          "eco": "B16"
+          "eco": "B16",
+          "plan": "Pion h6 odbiera białym pole g5 i daje gońcowi z f5 drogę odwrotu na h7. Teraz zadbaj o rozwój figur, bo białe mają już przewagę w centrum."
         }
       ]
     },
@@ -59,21 +65,25 @@
           "move": "Bg5",
           "label": "Wariant klasyczny z Gg5",
           "lichess": "French Defense: Classical, 4. Bg5",
-          "eco": "C12"
+          "eco": "C12",
+          "plan": "Goniec wiąże skoczka f6 z hetmanem i osłabia nacisk na e4. Po Ge7 zdecyduj, czy zamknąć centrum ruchem e5."
         },
         {
           "move": "e5",
           "label": "Wariant Steinitza",
           "lichess": "French Defense: Classical Variation, Steinitz Variation",
-          "eco": "C11"
+          "eco": "C11",
+          "plan": "Pion e5 wypędza skoczka i daje białym więcej miejsca. Po Sd7 wzmocnij d4, bo czarne mogą uderzyć pionem c5."
         },
         {
           "move": "exd5",
           "label": "Opóźniony wariant wymienny",
           "lichess": "French Defense: Classical Variation, Delayed Exchange Variation",
-          "eco": "C11"
+          "eco": "C11",
+          "plan": "Wymiana otwiera linię e i uwalnia czarnego gońca c8. Wykorzystaj aktywność skoczka c3 i szybko wyprowadź gońca f1."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/French_Defense"
     },
     {
       "rank": "4",
@@ -91,13 +101,16 @@
       "choices": [
         {
           "move": "d4",
-          "description": "Zajęcie centrum"
+          "description": "Zajęcie centrum",
+          "plan": "Pion d4 zajmuje centrum i otwiera drogę gońcowi c1. Pamiętaj, że hetman a5 wiąże skoczka c3 z królem."
         },
         {
           "move": "Nf3",
-          "description": "Rozwój skoczka"
+          "description": "Rozwój skoczka",
+          "plan": "Skoczek wspiera d4 i przybliża roszadę. Po c6 czarny hetman może schować się na c7, więc skup się na zajęciu centrum."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/Scandinavian_Defense"
     },
     {
       "rank": "5",
@@ -115,15 +128,18 @@
       "choices": [
         {
           "move": "Nxd4",
-          "description": "Odbicie skoczkiem"
+          "description": "Odbicie skoczkiem",
+          "plan": "Skoczek wraca do centrum i kontroluje b5 oraz f5. Po Sf6 obroń pionka e4 ruchem Sc3."
         },
         {
           "move": "Qxd4",
           "label": "Wariant Czechowera",
           "lichess": "Sicilian Defense: Chekhover Variation",
-          "eco": "B53"
+          "eco": "B53",
+          "plan": "Hetman odbija pionka i zostawia skoczka na f3. Po Sc6 możesz zagrać Gb5, wiążąc atakującego skoczka z królem."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/Sicilian_Defense"
     },
     {
       "rank": "6",
@@ -141,13 +157,16 @@
       "choices": [
         {
           "move": "Bg2",
-          "description": "Fianchetto gońca"
+          "description": "Fianchetto gońca",
+          "plan": "Goniec wzmacnia obronę e4. Po d3 i f4 możesz rozpocząć atak na skrzydle królewskim, pilnując pola d4."
         },
         {
           "move": "d3",
-          "description": "Wsparcie piona e4"
+          "description": "Wsparcie piona e4",
+          "plan": "Pion d3 podpiera e4 i otwiera drogę gońcowi c1. Ustaw drugiego gońca na g2 i przygotuj f4."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/Sicilian_Defense_Closed"
     },
     {
       "rank": "7",
@@ -165,13 +184,16 @@
       "choices": [
         {
           "move": "d4",
-          "description": "Zajęcie centrum"
+          "description": "Zajęcie centrum",
+          "plan": "Piony d4 i e5 zajmują centrum. Po cxd4 odbij pionem c3 i dopilnuj, żeby czarne nie rozbiły centrum ruchem d6."
         },
         {
           "move": "Nf3",
-          "description": "Rozwój skoczka"
+          "description": "Rozwój skoczka",
+          "plan": "Skoczek osłania e5 i przygotowuje d4. Po d6 sprawdź, czy wysunięty pion ma dostateczną ochronę."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/Sicilian_Defense_Alapin_Variation"
     },
     {
       "rank": "8",
@@ -189,15 +211,18 @@
       "choices": [
         {
           "move": "c3",
-          "description": "Podparcie centrum"
+          "description": "Podparcie centrum",
+          "plan": "Pion c3 wspiera podstawę łańcucha pionów na d4. Po Hb6 pilnuj jednocześnie d4 i b2."
         },
         {
           "move": "Nf3",
           "label": "System Nimzowitscha",
           "lichess": "French Defense: Advance Variation, Nimzowitsch System",
-          "eco": "C02"
+          "eco": "C02",
+          "plan": "Skoczek broni d4 i przyspiesza roszadę. Po cxd4 rozważ odbicie skoczkiem, ale pilnuj pionka e5."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/French_Defense"
     },
     {
       "rank": "9",
@@ -215,19 +240,23 @@
       "choices": [
         {
           "move": "Nf3",
-          "description": "Rozwój skoczka"
+          "description": "Rozwój skoczka",
+          "plan": "Skoczek wzmacnia d4 i kontroluje e5. Wyprowadź gońca na d3 i zrób roszadę, zanim otworzysz linię e dla wieży."
         },
         {
           "move": "Bd3",
-          "description": "Goniec na przekątnej b1–h7"
+          "description": "Goniec na przekątnej b1–h7",
+          "plan": "Goniec celuje w h7 i zwalnia pole do roszady. Po Sc6 i Sb4 pilnuj gońca na d3."
         },
         {
           "move": "c4",
           "label": "Wariant Monte Carlo",
           "lichess": "French Defense: Exchange Variation, Monte Carlo Variation",
-          "eco": "C01"
+          "eco": "C01",
+          "plan": "Pion c4 od razu atakuje d5. Jeśli zostaniesz z izolowanym pionem d4, wykorzystaj otwarte linie, zanim czarne zablokują go na d5."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/French_Defense"
     },
     {
       "rank": "10",
@@ -247,25 +276,29 @@
           "move": "Nf3",
           "label": "Wariant Shorta",
           "lichess": "Caro-Kann Defense: Advance Variation, Short Variation",
-          "eco": "B12"
+          "eco": "B12",
+          "plan": "Skoczek wspiera d4 i e5. Przygotuj Ge2 i roszadę, a na c5 miej gotową obronę d4."
         },
         {
           "move": "Nc3",
           "label": "Atak van der Wiela",
           "lichess": "Caro-Kann Defense: Advance Variation, Van der Wiel Attack",
-          "eco": "B12"
+          "eco": "B12",
+          "plan": "Skoczek naciska na d5 i wspiera e4. Po e6 możesz przepędzić gońca ruchem g4, ale najpierw sprawdź kontrę c5."
         },
         {
           "move": "h4",
           "label": "Wariant Tala",
           "lichess": "Caro-Kann Defense: Advance Variation, Tal Variation",
-          "eco": "B12"
+          "eco": "B12",
+          "plan": "Pion h4 zapowiada g4 i h5, które mogą odciąć gońcowi odwrót. Po h5 wróć do rozwoju figur."
         },
         {
           "move": "Ne2",
           "label": "Wariant Bronsteina",
           "lichess": "Caro-Kann Defense: Advance Variation, Bronstein Variation",
-          "eco": "B12"
+          "eco": "B12",
+          "plan": "Skoczek z e2 może ruszyć na g3 i zaatakować gońca. Zanim zagrasz Sg3, sprawdź, czy czarne nie uderzą w d4 ruchem c5."
         }
       ]
     },
@@ -285,17 +318,20 @@
       "choices": [
         {
           "move": "Bd3",
-          "description": "Goniec na przekątnej b1–h7"
+          "description": "Goniec na przekątnej b1–h7",
+          "plan": "Goniec kontroluje f5 i utrudnia rozwój czarnego gońca na to pole. Przygotuj c3 i Gf4, pilnując pionka d4."
         },
         {
           "move": "Nf3",
-          "description": "Rozwój skoczka"
+          "description": "Rozwój skoczka",
+          "plan": "Skoczek broni d4 i wspiera e5. Możesz jeszcze wybrać między spokojnym c3 a atakiem na d5 ruchem c4."
         },
         {
           "move": "c4",
           "label": "Atak Panowa",
           "lichess": "Caro-Kann Defense: Panov Attack",
-          "eco": "B13"
+          "eco": "B13",
+          "plan": "Pion c4 podważa d5 i otwiera grę figurom. Po wymianach pilnuj izolowanego pionka d4 i szukaj okazji do d5."
         }
       ]
     },
@@ -317,13 +353,16 @@
           "move": "Nf3",
           "label": "Wariant nowoczesny",
           "lichess": "Alekhine Defense: Modern Variation",
-          "eco": "B04"
+          "eco": "B04",
+          "plan": "Skoczek broni e5 bez dalszego wysuwania pionów. Po dxe5 możesz odbić skoczkiem i nacisnąć na f7."
         },
         {
           "move": "c4",
-          "description": "Atak na skoczka d5"
+          "description": "Atak na skoczka d5",
+          "plan": "Pion c4 przegania skoczka z d5. Po Sb6 zadbaj o obronę d4 i e5, zanim poszerzysz centrum ruchem f4."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/Alekhine_Defense"
     },
     {
       "rank": "K",
@@ -341,19 +380,22 @@
       "choices": [
         {
           "move": "Be3",
-          "description": "Rozwój gońca"
+          "description": "Rozwój gońca",
+          "plan": "Goniec wzmacnia d4 i przygotowuje Hd2. Jeśli planujesz długą roszadę, sprawdź, jak szybko czarne mogą ruszyć pionami a i b."
         },
         {
           "move": "f4",
           "label": "Atak pseudoaustriacki",
           "lichess": "Modern Defense: Pseudo-Austrian Attack",
-          "eco": "B06"
+          "eco": "B06",
+          "plan": "Pion f4 wspiera przełom e5. Wyprowadź skoczka na f3, by wzmocnić d4 przed kontrą c5."
         },
         {
           "move": "Nf3",
           "label": "Wariant dwóch skoczków",
           "lichess": "Modern Defense: Two Knights Variation",
-          "eco": "B06"
+          "eco": "B06",
+          "plan": "Skoczek broni d4 przed gońcem g7. Po Sf6 możesz przejść do klasycznej obrony Pirca i przygotować krótką roszadę."
         }
       ]
     },
@@ -374,11 +416,13 @@
       "choices": [
         {
           "move": "Nc6",
-          "description": "Kontrola pola d4"
+          "description": "Kontrola pola d4",
+          "plan": "Skoczek kontroluje d4 i e5. Po Gc4 zadbaj o obronę f7 i przygotuj e6, żeby ograniczyć białego gońca."
         },
         {
           "move": "e6",
-          "description": "Kontrola pola d5"
+          "description": "Kontrola pola d5",
+          "plan": "Pion e6 odbiera białym pole d5 i otwiera drogę gońcowi f8. Nie zwlekaj z rozwojem, bo białe mogą szybko ustawić wieże na liniach c i d."
         }
       ]
     },
@@ -400,19 +444,22 @@
           "move": "c3",
           "label": "Wariant klasyczny",
           "lichess": "Italian Game: Classical Variation",
-          "eco": "C53"
+          "eco": "C53",
+          "plan": "Pion c3 przygotowuje d4 z atakiem na gońca c5. Po Sf6 uwzględnij też nacisk na e4."
         },
         {
           "move": "d3",
           "label": "Giuoco Pianissimo",
           "lichess": "Italian Game: Giuoco Pianissimo",
-          "eco": "C50"
+          "eco": "C50",
+          "plan": "Pion d3 broni e4 i otwiera drogę gońcowi c1. Przygotuj roszadę i c3, a z d4 poczekaj na dogodny moment."
         },
         {
           "move": "b4",
           "label": "Gambit Evansa",
           "lichess": "Italian Game: Evans Gambit",
-          "eco": "C51"
+          "eco": "C51",
+          "plan": "Białe oddają pionka, by odciągnąć gońca z c5. Po Gxb4 zagraj c3 z tempem i przygotuj d4."
         }
       ]
     },
@@ -434,25 +481,30 @@
           "move": "Ng5",
           "label": "Atak skoczkiem",
           "lichess": "Italian Game: Two Knights Defense, Knight Attack",
-          "eco": "C57"
+          "eco": "C57",
+          "plan": "Skoczek i goniec wspólnie atakują f7. Po d5 sprawdź, jak otworzyć przekątną gońca przez exd5.",
+          "planSource": "https://lichess.org/video/rKoZkrBWDbU"
         },
         {
           "move": "d3",
           "label": "Nowoczesny debiut gońca",
           "lichess": "Italian Game: Two Knights Defense, Modern Bishop's Opening",
-          "eco": "C55"
+          "eco": "C55",
+          "plan": "Pion d3 osłania e4, więc białe mogą spokojnie zrobić roszadę. Jeśli czarne zagrają d5, pamiętaj o ataku na gońca c4."
         },
         {
           "move": "d4",
           "label": "Wariant otwarty",
           "lichess": "Italian Game: Two Knights Defense, Open Variation",
-          "eco": "C56"
+          "eco": "C56",
+          "plan": "Pion d4 podważa e5 i otwiera drogę gońcowi c1. Po exd4 rozważ e5 z atakiem na skoczka f6."
         },
         {
           "move": "Nc3",
           "label": "Cztery skoczki – wariant włoski",
           "lichess": "Four Knights Game: Italian Variation",
-          "eco": "C47"
+          "eco": "C47",
+          "plan": "Skoczek broni e4, ale po Sxe4 i Sxe4 czarne mają d5 z atakiem na dwie figury. Przed odbiciem rozważ Gxf7+."
         }
       ]
     },
@@ -472,13 +524,16 @@
       "choices": [
         {
           "move": "Ba4",
-          "description": "Odwrót gońca"
+          "description": "Odwrót gońca",
+          "plan": "Goniec zachowuje nacisk na skoczka c6. Po b5 wycofaj go na b3, skąd będzie celował w f7."
         },
         {
           "move": "Bxc6",
           "label": "Wariant wymienny",
           "lichess": "Ruy Lopez: Exchange Variation",
-          "eco": "C68"
+          "eco": "C68",
+          "plan": "Białe oddają parę gońców, by zdwoić czarne piony na linii c. Po dxc6 nie spiesz się z Sxe5, bo Hd4 atakuje skoczka i pionka e4.",
+          "planSource": "https://lichess.org/study/Trmr5pwd"
         }
       ]
     },
@@ -498,13 +553,16 @@
       "choices": [
         {
           "move": "Nxd4",
-          "description": "Odbicie skoczkiem"
+          "description": "Odbicie skoczkiem",
+          "plan": "Skoczek odzyskuje pionka i zajmuje centrum. Po Gc5 obroń go ruchem Ge3 albo wymień na c6."
         },
         {
           "move": "Bc4",
           "label": "Gambit szkocki",
           "lichess": "Scotch Game: Scotch Gambit",
-          "eco": "C44"
+          "eco": "C44",
+          "plan": "Goniec atakuje f7, a białe odkładają odbicie pionka. Po Sf6 rozważ e5, by zyskać tempo na skoczku.",
+          "planSource": "https://lichess.org/video/RIyuyX_I3z4"
         }
       ]
     },
@@ -526,25 +584,29 @@
           "move": "Bb5",
           "label": "Wariant hiszpański",
           "lichess": "Four Knights Game: Spanish Variation",
-          "eco": "C48"
+          "eco": "C48",
+          "plan": "Goniec atakuje obrońcę e5. Po Gb4 pamiętaj, że czarne równie mocno naciskają na obrońcę e4."
         },
         {
           "move": "d4",
           "label": "Wariant szkocki",
           "lichess": "Four Knights Game: Scotch Variation",
-          "eco": "C47"
+          "eco": "C47",
+          "plan": "Białe otwierają centrum, wykorzystując oba rozwinięte skoczki. Po exd4 odbij skoczkiem z f3 i pilnuj e4."
         },
         {
           "move": "Bc4",
           "label": "Wariant włoski",
           "lichess": "Four Knights Game: Italian Variation",
-          "eco": "C47"
+          "eco": "C47",
+          "plan": "Goniec celuje w f7, ale czarne mogą poświęcić skoczka na e4. Po Sxe4 i Sxe4 ruch d5 atakuje gońca i skoczka."
         },
         {
           "move": "a3",
           "label": "Wariant Gunsberga",
           "lichess": "Four Knights Game: Gunsberg Variation",
-          "eco": "C47"
+          "eco": "C47",
+          "plan": "Pion a3 odbiera czarnemu gońcowi pole b4. Teraz przygotuj d4, zanim czarne same otworzą centrum."
         }
       ]
     },
@@ -564,13 +626,15 @@
       "choices": [
         {
           "move": "fxe5",
-          "description": "Bicie z atakiem na skoczka"
+          "description": "Bicie z atakiem na skoczka",
+          "plan": "Pion z f4 bije na e5 i atakuje skoczka f6. Po Sxe4 rozwiń skoczka na f3, by bronić e5 i osłonić pole h4."
         },
         {
           "move": "d3",
           "label": "Wariant Steinitza",
           "lichess": "Vienna Game: Vienna Gambit, Steinitz Variation",
-          "eco": "C29"
+          "eco": "C29",
+          "plan": "Pion d3 podpiera e4, ale pozwala czarnym otworzyć linię d. Po dxe4 i dxe4 przygotuj się na wymianę hetmanów i odbicie skoczkiem z c3."
         }
       ]
     },
@@ -590,11 +654,13 @@
       "choices": [
         {
           "move": "h4",
-          "description": "Atak na piona g5"
+          "description": "Atak na piona g5",
+          "plan": "Pion h4 podważa obronę pionka f4. Po g4 skoczek może wejść na e5 i zaatakować f7."
         },
         {
           "move": "Bc4",
-          "description": "Nacisk na f7"
+          "description": "Nacisk na f7",
+          "plan": "Goniec celuje w f7 i przygotowuje roszadę. Po g4 policz skutki oddania skoczka na f3, zanim zdecydujesz się na roszadę."
         }
       ]
     },
@@ -614,13 +680,15 @@
       "choices": [
         {
           "move": "Nf3",
-          "description": "Powrót skoczka"
+          "description": "Powrót skoczka",
+          "plan": "Skoczek wraca na f3 i ułatwia roszadę. Po Sxe4 zagraj d4, żeby otworzyć drogę gońcowi i zająć centrum."
         },
         {
           "move": "Nc4",
           "label": "Atak Paulsena",
           "lichess": "Petrov's Defense: Paulsen Attack",
-          "eco": "C42"
+          "eco": "C42",
+          "plan": "Skoczek omija f3 i kontroluje d6 oraz e5. Po Sxe4 uważaj na d5, które znów zaatakuje skoczka."
         }
       ]
     },
@@ -642,23 +710,27 @@
           "move": "Nxd4",
           "label": "Wariant wymienny",
           "lichess": "Philidor Defense: Exchange Variation",
-          "eco": "C41"
+          "eco": "C41",
+          "plan": "Skoczek odbija pionka i kontroluje f5. Po Sf6 rozwiń drugiego skoczka na c3, żeby obronić e4."
         },
         {
           "move": "Qxd4",
-          "description": "Odbicie hetmanem"
+          "description": "Odbicie hetmanem",
+          "plan": "Hetman broni e4 i naciska na g7. Po Sc6 wycofaj hetmana tak, by nie blokował rozwoju własnych figur."
         },
         {
           "move": "Bc4",
           "label": "Gambit Morphy’ego",
           "lichess": "Philidor Defense: Morphy Gambit",
-          "eco": "C41"
+          "eco": "C41",
+          "plan": "Goniec atakuje f7 i przygotowuje roszadę kosztem chwilowej straty pionka. Po c5 rozważ c3, żeby podważyć d4."
         },
         {
           "move": "c3",
           "label": "Gambit Birda",
           "lichess": "Philidor Defense: Bird Gambit",
-          "eco": "C41"
+          "eco": "C41",
+          "plan": "Białe proponują kolejnego pionka za szybki rozwój. Po dxc3 odbij skoczkiem i ustaw gońca na c4."
         }
       ]
     },
@@ -680,15 +752,18 @@
           "move": "Nc3",
           "label": "Hybryda wiedeńska",
           "lichess": "Bishop's Opening: Vienna Hybrid",
-          "eco": "C24"
+          "eco": "C24",
+          "plan": "Skoczek wzmacnia e4 i zostawia pionowi f drogę na f4. Przed atakiem sprawdź, czy czarne mogą zagrać d5 z tempem na gońcu."
         },
         {
           "move": "Nf3",
           "label": "Nowoczesny debiut gońca",
           "lichess": "Italian Game: Two Knights Defense, Modern Bishop's Opening",
-          "eco": "C55"
+          "eco": "C55",
+          "plan": "Skoczek atakuje e5 i przybliża roszadę. Po Gc5 możesz przygotować c3 i d4 jak w partii włoskiej."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/Bishops_Opening"
     },
     {
       "rank": "Q",
@@ -708,17 +783,20 @@
           "move": "Qe3",
           "label": "Atak Paulsena",
           "lichess": "Center Game: Paulsen Attack Variation",
-          "eco": "C22"
+          "eco": "C22",
+          "plan": "Hetman wspiera e4 i zostawia pole d2 gońcowi, co ułatwia długą roszadę. Uważaj na Sb4 z groźbą wtargnięcia na c2."
         },
         {
           "move": "Qa4",
-          "description": "Odwrót hetmana na a4"
+          "description": "Odwrót hetmana na a4",
+          "plan": "Hetman atakuje skoczka c6 i kontroluje pole b5. Po Sf6 dopilnuj obrony e4, zanim znów ruszysz hetmanem."
         },
         {
           "move": "Qc4",
           "label": "Wariant Halla",
           "lichess": "Center Game: Hall Variation",
-          "eco": "C22"
+          "eco": "C22",
+          "plan": "Hetman naciska na f7 i broni e4. Uważaj na Se5, które zaatakuje hetmana i osłoni f7."
         }
       ]
     },
@@ -738,11 +816,13 @@
       "choices": [
         {
           "move": "d4",
-          "description": "Uderzenie w centrum"
+          "description": "Uderzenie w centrum",
+          "plan": "Pion d4 atakuje e5, a po exd4 możesz odbić pionem c3. Przygotuj się też na Sxe4, po którym d5 przegania skoczka c6."
         },
         {
           "move": "Bb5",
-          "description": "Nacisk na skoczka c6"
+          "description": "Nacisk na skoczka c6",
+          "plan": "Goniec atakuje skoczka broniącego e5. Po a6 zdecyduj, czy zachować gońca, czy wymienić go przed d4."
         }
       ]
     },
@@ -762,11 +842,13 @@
       "choices": [
         {
           "move": "Bc4",
-          "description": "Ofiara drugiego piona"
+          "description": "Ofiara drugiego piona",
+          "plan": "Białe pozwalają na cxb2, żeby po Gxb2 oba gońce atakowały skrzydło królewskie. Pilnuj kontry d5, która może przerwać atak."
         },
         {
           "move": "Nxc3",
-          "description": "Odbicie skoczkiem"
+          "description": "Odbicie skoczkiem",
+          "plan": "Skoczek odbija pionka i kontroluje d5. Wykorzystaj przewagę w rozwoju, ustawiając gońca na c4 i szybko robiąc roszadę."
         }
       ]
     },
@@ -788,19 +870,23 @@
           "move": "Bg5",
           "label": "Wariant nowoczesny",
           "lichess": "Queen's Gambit Declined: Modern Variation",
-          "eco": "D50"
+          "eco": "D50",
+          "plan": "Goniec wiąże skoczka f6 z hetmanem i zwiększa nacisk na d5. Po Ge7 przygotuj e3, żeby móc odbić gońcem na c4."
         },
         {
           "move": "cxd5",
           "label": "Wariant wymienny",
           "lichess": "Queen's Gambit Declined: Exchange Variation",
-          "eco": "D35"
+          "eco": "D35",
+          "plan": "Po exd5 białe mogą ruszyć pionem b do b5, żeby osłabić pionka c6. Zanim zaczniesz ten plan, zabezpiecz króla przed kontrą w centrum.",
+          "planSource": "https://lichess.org/video/G2F8inwFmk0"
         },
         {
           "move": "Nf3",
           "label": "Wariant trzech skoczków",
           "lichess": "Queen's Gambit Declined: Three Knights Variation",
-          "eco": "D37"
+          "eco": "D37",
+          "plan": "Skoczek broni d4 i zostawia gońcowi wybór między g5 a f4. Po c5 sprawdź, kto skorzysta na otwarciu centrum."
         }
       ]
     },
@@ -822,25 +908,30 @@
           "move": "f4",
           "label": "Atak austriacki",
           "lichess": "Pirc Defense: Austrian Attack",
-          "eco": "B09"
+          "eco": "B09",
+          "plan": "Pion f4 wspiera e5 i daje białym przestrzeń do ataku na króla. Po Gg7 rozwiń skoczka na f3 i pilnuj d4 przed kontrą c5.",
+          "planSource": "https://lichess.org/study/sFabvhrU"
         },
         {
           "move": "Nf3",
           "label": "Wariant klasyczny",
           "lichess": "Pirc Defense: Classical Variation",
-          "eco": "B08"
+          "eco": "B08",
+          "plan": "Skoczek wzmacnia d4 i przygotowuje krótką roszadę. Po Gg7 wyprowadź gońca na e2 i obserwuj, czy czarne szykują e5."
         },
         {
           "move": "Bg5",
           "label": "Wariant Byrne’a",
           "lichess": "Pirc Defense: Byrne Variation",
-          "eco": "B07"
+          "eco": "B07",
+          "plan": "Goniec atakuje skoczka f6, który naciska na e4. Po Gg7 możesz przygotować Hd2 i długą roszadę."
         },
         {
           "move": "Bc4",
           "label": "System Chołmowa",
           "lichess": "Pirc Defense: Kholmov System",
-          "eco": "B07"
+          "eco": "B07",
+          "plan": "Goniec celuje w f7 i kontroluje e6. Przed atakiem sprawdź kontrę d5, która uderza jednocześnie w gońca i e4."
         }
       ]
     },
@@ -862,13 +953,15 @@
           "move": "e3",
           "label": "Wariant normalny",
           "lichess": "Queen's Gambit Accepted: Normal Variation",
-          "eco": "D25"
+          "eco": "D25",
+          "plan": "Pion e3 otwiera gońcowi drogę do odbicia na c4. Po c5 zadbaj o aktywność figur, jeśli pion d4 zostanie bez wsparcia sąsiednich pionów."
         },
         {
           "move": "Nc3",
           "label": "Wariant Showaltera",
           "lichess": "Queen's Gambit Accepted: Showalter Variation",
-          "eco": "D24"
+          "eco": "D24",
+          "plan": "Skoczek kontroluje e4 i d5, ale czarne wciąż mają dodatkowego pionka na c4. Po a6 sprawdź, czy trzeba powstrzymać b5 ruchem a4."
         }
       ]
     },
@@ -890,13 +983,15 @@
           "move": "Nc3",
           "label": "Wariant trzech skoczków",
           "lichess": "Slav Defense: Three Knights Variation",
-          "eco": "D15"
+          "eco": "D15",
+          "plan": "Skoczek zwiększa nacisk na d5 i wspiera e4. Po dxc4 ruch a4 utrudnia czarnym obronę zdobytego pionka przez b5."
         },
         {
           "move": "e3",
           "label": "Wariant spokojny",
           "lichess": "Slav Defense: Quiet Variation",
-          "eco": "D11"
+          "eco": "D11",
+          "plan": "Pion e3 umożliwia odbicie gońcem na c4. Pamiętaj, że zamyka też drogę gońcowi c1, więc zaplanuj dla niego b2 albo d2."
         }
       ]
     },
@@ -916,11 +1011,13 @@
       "choices": [
         {
           "move": "e3",
-          "description": "Otwarcie drogi gońcowi f1"
+          "description": "Otwarcie drogi gońcowi f1",
+          "plan": "Pion e3 osłania d4 i gońca f4. Po c5 i Hb6 pilnuj b2, bo goniec z f4 już go nie broni."
         },
         {
           "move": "Nbd2",
-          "description": "Rozwój skoczka z b1"
+          "description": "Rozwój skoczka z b1",
+          "plan": "Skoczek wspiera e4 i może odbić na f3. Po c5 wzmocnij d4 pionem c3 i wyprowadź gońca f1."
         }
       ]
     },
@@ -942,11 +1039,13 @@
           "move": "e4",
           "label": "Wariant normalny",
           "lichess": "King's Indian Defense: Normal Variation",
-          "eco": "E70"
+          "eco": "E70",
+          "plan": "Trzy piony dają białym przewagę przestrzeni. Po d6 przygotuj Sf3 i roszadę, zanim czarne zaatakują centrum przez e5 lub c5."
         },
         {
           "move": "Nf3",
-          "description": "Rozwój skoczka"
+          "description": "Rozwój skoczka",
+          "plan": "Skoczek zabezpiecza d4 i pozwala odłożyć decyzję o e4. Po d5 gra może przejść do obrony Grünfelda."
         }
       ]
     },
@@ -968,25 +1067,29 @@
           "move": "e3",
           "label": "System Rubinsteina",
           "lichess": "Nimzo-Indian Defense: Rubinstein System",
-          "eco": "E40"
+          "eco": "E40",
+          "plan": "Pion e3 otwiera gońcowi f1 drogę na d3 i broni d4. Po Gxc3+ wykorzystaj parę gońców, zanim czarne zablokują zdwojone piony."
         },
         {
           "move": "Qc2",
           "label": "Wariant klasyczny",
           "lichess": "Nimzo-Indian Defense: Classical Variation",
-          "eco": "E32"
+          "eco": "E32",
+          "plan": "Hetman broni skoczka c3, więc po wymianie możesz odbić bez zdwajania pionów. Pilnuj rozwoju, bo wczesne wyjście hetmana kosztuje tempo."
         },
         {
           "move": "Bg5",
           "label": "Wariant leningradzki",
           "lichess": "Nimzo-Indian Defense: Leningrad Variation",
-          "eco": "E30"
+          "eco": "E30",
+          "plan": "Goniec wiąże skoczka f6 z hetmanem. Po h6 i Gh4 przygotuj się na c5 z naciskiem na d4."
         },
         {
           "move": "g3",
           "label": "Wariant Romaniszyna",
           "lichess": "Nimzo-Indian Defense: Romanishin Variation",
-          "eco": "E20"
+          "eco": "E20",
+          "plan": "Białe przygotowują Gg2, by naciskać na d5. Po Gxc3+ trzeba będzie zdecydować, jak wykorzystać otwartą linię b po bxc3."
         }
       ]
     },
@@ -1006,11 +1109,13 @@
       "choices": [
         {
           "move": "Nf3",
-          "description": "Rozwój skoczka"
+          "description": "Rozwój skoczka",
+          "plan": "Skoczek kontroluje e5 i pozwala zrobić roszadę. Po Gg7 pamiętaj, że czarne mogą przygotować e5 przez d6."
         },
         {
           "move": "c4",
-          "description": "Nacisk na d5"
+          "description": "Nacisk na d5",
+          "plan": "Pion c4 kontroluje d5 i daje białym przestrzeń na skrzydle hetmańskim. Rozwiń skoczka na c3 i pilnuj przełomu e5."
         }
       ]
     },
@@ -1030,11 +1135,13 @@
       "choices": [
         {
           "move": "Nc3",
-          "description": "Wsparcie piona d5"
+          "description": "Wsparcie piona d5",
+          "plan": "Skoczek broni wysuniętego pionka d5 i wspiera e4. Po exd5 i cxd5 wykorzystaj przewagę przestrzeni, pilnując kontry b5."
         },
         {
           "move": "Nf3",
-          "description": "Kontrola pola e5"
+          "description": "Kontrola pola e5",
+          "plan": "Skoczek kontroluje e5 i wspiera d4. Po wymianie na d5 rozwiń drugiego skoczka na c3, by zabezpieczyć pionka i przygotować e4."
         }
       ]
     },
@@ -1054,11 +1161,13 @@
       "choices": [
         {
           "move": "e3",
-          "description": "Otwarcie drogi gońcowi f1"
+          "description": "Otwarcie drogi gońcowi f1",
+          "plan": "Pion e3 broni gońca na f4 i otwiera przekątną gońcowi f1. Po c5 uważaj na nacisk na d4, bo własny skoczek blokuje c3."
         },
         {
           "move": "Nb5",
-          "description": "Nacisk na c7"
+          "description": "Nacisk na c7",
+          "plan": "Skoczek i goniec grożą wtargnięciem na c7 z szachem i atakiem na wieżę. Po Sa6 nie bij na c7 bez sprawdzenia obrony tego pola."
         }
       ]
     },
@@ -1078,11 +1187,13 @@
       "choices": [
         {
           "move": "Bd3",
-          "description": "Goniec na przekątnej b1–h7"
+          "description": "Goniec na przekątnej b1–h7",
+          "plan": "Goniec celuje w h7 i wspiera przyszłe e4. Przygotuj roszadę i Sbd2, zanim otworzysz centrum."
         },
         {
           "move": "c3",
-          "description": "Wsparcie piona d4"
+          "description": "Wsparcie piona d4",
+          "plan": "Pion c3 wspiera d4 i przygotowuje ustawienie skoczka na d2. Wyprowadź gońca na d3 i szukaj dogodnego momentu na e4."
         }
       ]
     },
@@ -1102,19 +1213,23 @@
       "choices": [
         {
           "move": "cxd5",
-          "description": "Wymiana na d5"
+          "description": "Wymiana na d5",
+          "plan": "Po Sxd5 białe mogą zagrać e4 i zbudować silne centrum. Po Sxc3 i bxc3 przygotuj obronę d4 przed c5 i gońcem g7.",
+          "planSource": "https://lichess.org/video/C1EbPsdB4FM"
         },
         {
           "move": "Nf3",
           "label": "Wariant trzech skoczków",
           "lichess": "Grünfeld Defense: Three Knights Variation",
-          "eco": "D90"
+          "eco": "D90",
+          "plan": "Skoczek wzmacnia d4 i pozostawia napięcie w centrum. Po Gg7 zdecyduj, czy wymienić na d5, czy rozwinąć gońca na f4."
         },
         {
           "move": "Bg5",
           "label": "Wariant sztokholmski",
           "lichess": "Grünfeld Defense: Stockholm Variation",
-          "eco": "D80"
+          "eco": "D80",
+          "plan": "Goniec atakuje skoczka f6, który wspiera d5. Po Se4 sprawdź, jak obronić jednocześnie gońca g5 i skoczka c3."
         }
       ]
     },
@@ -1136,25 +1251,29 @@
           "move": "g3",
           "label": "Wariant fianchetto",
           "lichess": "Queen's Indian Defense: Fianchetto Variation",
-          "eco": "E15"
+          "eco": "E15",
+          "plan": "Białe przygotowują Gg2, by przeciwstawić gońca czarnemu gońcowi b7. Po Ga6 pamiętaj o obronie pionka c4."
         },
         {
           "move": "Nc3",
           "label": "Wariant Kasparowa",
           "lichess": "Queen's Indian Defense: Kasparov Variation",
-          "eco": "E12"
+          "eco": "E12",
+          "plan": "Skoczek wspiera e4 i zwiększa kontrolę nad d5. Po Gb4 licz się ze związaniem skoczka i możliwością zdwojenia pionów."
         },
         {
           "move": "a3",
           "label": "Wariant Petrosjana",
           "lichess": "Queen's Indian Defense: Petrosian Variation",
-          "eco": "E12"
+          "eco": "E12",
+          "plan": "Pion a3 odbiera gońcowi pole b4. Teraz możesz zagrać Sc3 i przygotować e4 bez obawy o związanie skoczka."
         },
         {
           "move": "Bf4",
           "label": "Wariant Milesa",
           "lichess": "Queen's Indian Defense: Miles Variation",
-          "eco": "E12"
+          "eco": "E12",
+          "plan": "Goniec kontroluje e5 i c7, zanim ruch e3 zamknie mu przekątną. Po Gb7 pilnuj nacisku na f3 i g2."
         }
       ]
     },
@@ -1174,13 +1293,16 @@
       "choices": [
         {
           "move": "cxd5",
-          "description": "Wymiana na d5"
+          "description": "Wymiana na d5",
+          "plan": "Wymiana usuwa czarnego pionka z centrum. Po Sxd5 zagraj Gg2, by dołożyć drugi atak na skoczka."
         },
         {
           "move": "Bg2",
-          "description": "Fianchetto gońca"
+          "description": "Fianchetto gońca",
+          "plan": "Goniec naciska na d5 razem ze skoczkiem c3 i pionem c4. Po d4 znajdź skoczkowi bezpieczne pole, zanim przystąpisz do kontrataku."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/English_Opening"
     },
     {
       "rank": "3",
@@ -1198,13 +1320,16 @@
       "choices": [
         {
           "move": "Bg2",
-          "description": "Fianchetto gońca"
+          "description": "Fianchetto gońca",
+          "plan": "Goniec wzmacnia nacisk na d5. Jeśli czarne odpowiedzą symetrycznie, przygotuj Sf3 i wybierz moment na d4."
         },
         {
           "move": "Nf3",
-          "description": "Kontrola pola d4"
+          "description": "Kontrola pola d4",
+          "plan": "Skoczek kontroluje d4 i e5. Po Gg7 zagraj Gg2 i sprawdź, czy możesz otworzyć centrum ruchem d4."
         }
-      ]
+      ],
+      "planSource": "https://lichess.org/opening/English_Opening"
     },
     {
       "rank": "4",
@@ -1222,11 +1347,13 @@
       "choices": [
         {
           "move": "Bg2",
-          "description": "Fianchetto gońca"
+          "description": "Fianchetto gońca",
+          "plan": "Goniec przygotowuje roszadę i po odejściu skoczka f3 będzie naciskał na d5. Po d4 szukaj sposobu na podważenie pionka przez e3."
         },
         {
           "move": "b3",
-          "description": "Przygotowanie Gb2"
+          "description": "Przygotowanie Gb2",
+          "plan": "Pion b3 wspiera c4 i przygotowuje Gb2. Przy podwójnym fianchetcie pilnuj, żeby czarne nie zajęły zbyt dużo przestrzeni w centrum."
         }
       ]
     },
@@ -1246,11 +1373,13 @@
       "choices": [
         {
           "move": "Bb5",
-          "description": "Nacisk na skoczka c6"
+          "description": "Nacisk na skoczka c6",
+          "plan": "Goniec wiąże skoczka c6 z królem, przez co pion e5 traci obronę. Po Gd6 policz obrońców e5 przed biciem."
         },
         {
           "move": "Nf3",
-          "description": "Nacisk na e5"
+          "description": "Nacisk na e5",
+          "plan": "Skoczek i goniec b2 naciskają na e5. Po e4 skoczek musi odejść, więc zawczasu sprawdź możliwość Sd4."
         }
       ]
     },
@@ -1270,11 +1399,13 @@
       "choices": [
         {
           "move": "b3",
-          "description": "Przygotowanie Gb2"
+          "description": "Przygotowanie Gb2",
+          "plan": "Goniec z b2 wesprze kontrolę nad e5 i spojrzy na skrzydło królewskie. Nie odkładaj roszady, bo ruch f4 odsłonił przekątną do króla."
         },
         {
           "move": "Be2",
-          "description": "Przygotowanie roszady"
+          "description": "Przygotowanie roszady",
+          "plan": "Goniec zwalnia f1 do roszady. Przygotuj Se5 i pilnuj, czy czarne nie podważają centrum ruchem c5."
         }
       ]
     },
@@ -1294,11 +1425,13 @@
       "choices": [
         {
           "move": "Nf3",
-          "description": "Rozwój skoczka"
+          "description": "Rozwój skoczka",
+          "plan": "Skoczek broni gońca e5 i kontroluje d4. Po d6 przygotuj odwrót gońca na b2."
         },
         {
           "move": "c4",
-          "description": "Kontrola pola d5"
+          "description": "Kontrola pola d5",
+          "plan": "Pion c4 kontroluje d5 i otwiera hetmanowi drogę na a4. Po d6 pamiętaj, że czarne atakują gońca e5."
         }
       ]
     },
@@ -1318,11 +1451,13 @@
       "choices": [
         {
           "move": "Nf3",
-          "description": "Rozwój skoczka królewskiego"
+          "description": "Rozwój skoczka królewskiego",
+          "plan": "Skoczek atakuje e5 i przygotowuje roszadę. Po e4 sprawdź możliwość dxe4, zanim wycofasz skoczka."
         },
         {
           "move": "Nc3",
-          "description": "Nacisk na d5"
+          "description": "Nacisk na d5",
+          "plan": "Skoczek naciska na d5 i wspiera e4. Po d4 rozważ odejście na e4, skąd skoczek kontroluje f6 i c5."
         }
       ]
     },
@@ -1342,11 +1477,13 @@
       "choices": [
         {
           "move": "Ng3",
-          "description": "Skoczek na g3"
+          "description": "Skoczek na g3",
+          "plan": "Skoczek kontroluje f5 i zwalnia e2 dla gońca. Po h5 uważaj na h4, które może go ponownie przegonić."
         },
         {
           "move": "d3",
-          "description": "Wsparcie piona e4"
+          "description": "Wsparcie piona e4",
+          "plan": "Pion d3 wzmacnia e4 i otwiera drogę gońcowi c1. Przygotuj f4, ale najpierw znajdź skoczkowi e2 aktywne pole."
         }
       ]
     },
@@ -1366,11 +1503,13 @@
       "choices": [
         {
           "move": "Nf3",
-          "description": "Rozwój skoczka królewskiego"
+          "description": "Rozwój skoczka królewskiego",
+          "plan": "Skoczek wspiera d4 i przygotowuje roszadę. Pamiętaj, że po odejściu gońca d3 pionek e4 może zostać bez obrony."
         },
         {
           "move": "Nc3",
-          "description": "Obrona piona e4"
+          "description": "Obrona piona e4",
+          "plan": "Skoczek broni e4, więc goniec d3 może swobodniej się ruszać. Po Gb4 sprawdź, jak związanie skoczka zmienia obronę e4."
         }
       ]
     },
@@ -1392,11 +1531,13 @@
           "move": "d5",
           "label": "Gambit berliński",
           "lichess": "Van Geet Opening: Berlin Gambit",
-          "eco": "B00"
+          "eco": "B00",
+          "plan": "Pion d5 atakuje skoczka c6, zanim białe odbiją na e4. Po Se5 sprawdź, czy możesz bezpiecznie odzyskać pionka."
         },
         {
           "move": "Be3",
-          "description": "Rozwój gońca"
+          "description": "Rozwój gońca",
+          "plan": "Goniec zabezpiecza d4 i zwalnia c1 do długiej roszady. Po Sf6 pamiętaj, że czarny skoczek broni pionka e4."
         }
       ]
     },
@@ -1416,11 +1557,13 @@
       "choices": [
         {
           "move": "Bf4",
-          "description": "Obrona piona e5"
+          "description": "Obrona piona e5",
+          "plan": "Goniec broni zdobytego pionka e5. Po Hb4+ uważaj na jednoczesny atak na gońca f4 i pionka b2."
         },
         {
           "move": "Nc3",
-          "description": "Rozwój skoczka"
+          "description": "Rozwój skoczka",
+          "plan": "Skoczek rozwija się z kontrolą nad d5 i e4. Po Sxe5 możesz wymienić skoczki na e5, a po Hxe5 rozwinąć gońca na e3."
         }
       ]
     },
@@ -1440,19 +1583,22 @@
       "choices": [
         {
           "move": "f3",
-          "description": "Atak na piona e4"
+          "description": "Atak na piona e4",
+          "plan": "Białe proponują pionka za otwarcie linii f. Po exf3 odbij skoczkiem, rozwiń gońca i szybko zrób roszadę."
         },
         {
           "move": "Bg5",
           "label": "Gambit von Popiela",
           "lichess": "Blackmar-Diemer Gambit: von Popiel Gambit",
-          "eco": "D00"
+          "eco": "D00",
+          "plan": "Goniec atakuje skoczka f6, który broni e4. Po Gf5 przygotuj f3, żeby ponownie podważyć wysuniętego pionka."
         },
         {
           "move": "Be3",
           "label": "Gambit Rasy–Studiera",
           "lichess": "Blackmar-Diemer Gambit: Rasa-Studier Gambit",
-          "eco": "D00"
+          "eco": "D00",
+          "plan": "Goniec wzmacnia d4 i przygotowuje długą roszadę po Hd2. Po Gf5 czarne dodatkowo bronią e4, więc zaplanuj podważenie pionka ruchem f3."
         }
       ]
     },
@@ -1472,11 +1618,13 @@
       "choices": [
         {
           "move": "e3",
-          "description": "Otwarcie drogi gońcowi f1"
+          "description": "Otwarcie drogi gońcowi f1",
+          "plan": "Pion e3 otwiera drogę gońcowi f1 i broni d4. Po c5 rozważ c3, a następnie rozwój skoczka na d2."
         },
         {
           "move": "f3",
-          "description": "Atak na skoczka e4"
+          "description": "Atak na skoczka e4",
+          "plan": "Pion f3 przegania skoczka i przygotowuje e4. Po Sf6 zadbaj o bezpieczeństwo króla, bo skoczek g1 stracił naturalne pole rozwoju."
         }
       ]
     }

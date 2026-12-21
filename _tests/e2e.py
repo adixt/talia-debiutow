@@ -23,11 +23,20 @@ def check(page, url):
     page.locator("#list button").click()
     expect(page.locator("h1")).to_have_text("Obrona Pirca")
     expect(page.locator(".choice")).to_have_count(4)
+    plan = page.locator("#plan")
+    expect(plan).to_be_hidden()
     page.get_by_text("Atak austriacki").click()
     expect(page.locator("#chosen")).to_have_text("Wybrano: 4.f4")
+    expect(plan).to_be_visible()
+    expect(plan).to_contain_text("Pion f4")
     page.get_by_text("Wariant klasyczny").click()
     expect(page.locator("#chosen")).to_have_text("Wybrano: 4.Sf3")
     expect(page.locator(".choice.active")).to_have_count(1)
+    expect(plan).to_contain_text("Skoczek wzmacnia d4")
+    expect(plan).not_to_contain_text("Pion f4")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    draw.click()
+    expect(plan).to_be_hidden()
 
 
 def recovery(page, url):

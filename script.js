@@ -110,7 +110,10 @@ function render(i) {
         <div class="choices">
           ${c.choices.map((option, k) => choiceButton(option, k, num)).join("")}
         </div>
+      </div>
+      <div class="feedback" aria-live="polite" aria-atomic="true">
         <div class="chosen" id="chosen"></div>
+        <p class="plan" id="plan"></p>
       </div>
     </div>`;
 
@@ -123,7 +126,9 @@ function render(i) {
         x.setAttribute("aria-pressed", String(k === choice));
       });
 
-      $("chosen").textContent = `Wybrano: ${num}${pl(c.choices[choice].move)}`;
+      const option = c.choices[choice];
+      $("chosen").textContent = `Wybrano: ${num}${pl(option.move)}`;
+      $("plan").textContent = option.plan || "";
     };
   });
 
