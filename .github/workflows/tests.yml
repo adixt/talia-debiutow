@@ -21,7 +21,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version-file: package.json
       - name: Verify the chess.js copy served by Pages
         run: |
           npm ci --ignore-scripts
