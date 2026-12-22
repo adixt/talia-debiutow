@@ -1,4 +1,4 @@
-import { diagram } from "./board.js?v=6";
+import { diagram } from "./board.js?v=7";
 
 let cards = [];
 let remaining = [];

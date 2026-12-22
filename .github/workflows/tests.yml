@@ -26,7 +26,7 @@ jobs:
         run: |
           npm ci --ignore-scripts
           npm run sync:chess
-          git diff --exit-code -- vendor/chess.js || {
+          git diff --quiet -- vendor/chess.js || {
             echo "::error::Run npm ci --ignore-scripts and npm run sync:chess, then commit vendor/chess.js."
             exit 1
           }
