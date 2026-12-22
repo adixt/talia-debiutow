@@ -15,7 +15,7 @@ jobs:
   tests:
     outputs:
       tree: ${{ steps.sync.outputs.tree }}
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
@@ -33,18 +33,22 @@ jobs:
           echo "tree=$(git write-tree)" >> "$GITHUB_OUTPUT"
       - name: Unit and integration
         run: node --test _tests/*.test.cjs
+      - &python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
       - &chromium
         name: Install Chromium
         run: |
-          python3 -m pip install playwright==1.56.0
-          python3 -m playwright install --with-deps chromium
+          python3 -m pip install -r _tests/requirements.txt
+          python3 -m playwright install --with-deps --only-shell chromium
       - name: E2E on project subpath
         run: python3 _tests/e2e.py
 
   sync:
     needs: tests
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 5
     permissions:
       contents: write
@@ -81,13 +85,14 @@ jobs:
 
   pages:
     needs: sync
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
         with:
           ref: ${{ needs.sync.outputs.revision }}
           persist-credentials: false
+      - *python
       - *chromium
       - name: Verify published files and run E2E on Pages
         env:
