@@ -13,6 +13,8 @@ permissions:
 
 jobs:
   tests:
+    outputs:
+      tree: ${{ steps.sync.outputs.tree }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -22,30 +24,79 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: package.json
-      - name: Verify the chess.js copy served by Pages
+      - name: Prepare Pages files from the locked chess.js package
+        id: sync
         run: |
           npm ci --ignore-scripts
           npm run sync:chess
-          git diff --quiet -- vendor/chess.js || {
-            echo "::error::Run npm ci --ignore-scripts and npm run sync:chess, then commit vendor/chess.js."
-            exit 1
-          }
+          git add vendor/chess.js board.js script.js index.html
+          echo "tree=$(git write-tree)" >> "$GITHUB_OUTPUT"
       - name: Unit and integration
         run: node --test _tests/*.test.cjs
-      - name: Install Chromium
+      - &chromium
+        name: Install Chromium
         run: |
           python3 -m pip install playwright==1.56.0
           python3 -m playwright install --with-deps chromium
       - name: E2E on project subpath
         run: python3 _tests/e2e.py
-      - name: Verify published files and run E2E on Pages
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
+  sync:
+    needs: tests
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pages: write
+    outputs:
+      revision: ${{ steps.publish.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: package.json
+      - name: Reproduce the tested files without running dependency scripts
         env:
+          TESTED_TREE: ${{ needs.tests.outputs.tree }}
+        run: |
+          npm ci --ignore-scripts
+          node _tests/sync-chess.cjs
+          git add vendor/chess.js board.js script.js index.html
+          test "$(git write-tree)" = "$TESTED_TREE"
+      - name: Commit changed files and request a Pages build
+        id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Sync Pages assets with the locked chess.js version"
+            git push origin HEAD:refs/heads/main
+            # A push with GITHUB_TOKEN does not start a branch-based Pages build.
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          fi
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  pages:
+    needs: sync
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.sync.outputs.revision }}
+          persist-credentials: false
+      - *chromium
+      - name: Verify published files and run E2E on Pages
+        env:
+          REVISION: ${{ needs.sync.outputs.revision }}
           SITE_URL: https://adixt.github.io/talia-debiutow/
         run: |
           matches_release() {
             for file in index.html board.js vendor/chess.js script.js style.css debiuty.json; do
-              curl -fsS --max-time 10 "${SITE_URL}${file}?rev=${GITHUB_SHA}" |
+              curl -fsS --max-time 10 "${SITE_URL}${file}?rev=${REVISION}" |
                 cmp -s "$file" - || return 1
             done
           }

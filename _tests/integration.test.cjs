@@ -53,3 +53,11 @@ test("hung requests time out and manual retry restores the catalog", async () =>
   assert.equal(get("catalog").hidden, false);
   assert.equal(get("draw").textContent, "WYLOSUJ KARTĘ");
 });
+
+test("Pages loads the locked chess.js module through versioned imports", () => {
+  const { version } = require("../package-lock.json").packages["node_modules/chess.js"];
+  assert.ok(readFileSync("index.html", "utf8").includes(`-chess-${version}"`));
+  assert.ok(readFileSync("script.js", "utf8").includes(`-chess-${version}"`));
+  assert.ok(readFileSync("board.js", "utf8").includes(`./vendor/chess.js?v=${version}"`));
+  assert.deepEqual(readFileSync("vendor/chess.js"), readFileSync("node_modules/chess.js/dist/esm/chess.js"));
+});
