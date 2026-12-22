@@ -1,4 +1,4 @@
-import { Chess } from "./vendor/chess-0.13.4.js";
+import { Chess } from "./vendor/chess.js";
 
 // A 48-unit drawing for each piece. Shared silhouettes keep both armies legible.
 const silhouettes = {

@@ -1,0 +1,10 @@
+{
+  "name": "talia-debiutow",
+  "private": true,
+  "scripts": {
+    "sync:chess": "node _tests/sync-chess.cjs"
+  },
+  "dependencies": {
+    "chess.js": "0.13.4"
+  }
+}

@@ -94,7 +94,7 @@ with tempfile.TemporaryDirectory() as root, sync_playwright() as pw:
         site = Path(root) / "talia-debiutow"
         site.mkdir()
         (site / "vendor").mkdir()
-        for filename in ["board.js", "vendor/chess-0.13.4.js", "index.html", "script.js", "style.css", "debiuty.json"]:
+        for filename in ["board.js", "vendor/chess.js", "index.html", "script.js", "style.css", "debiuty.json"]:
             copy(filename, site / filename)
         handler = partial(SimpleHTTPRequestHandler, directory=root)
         server = ThreadingHTTPServer(("127.0.0.1", 0), handler)

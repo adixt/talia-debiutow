@@ -39,7 +39,7 @@ test("every continuation has a distinct, concise plan on its card", () => {
 });
 
 test("every diagram replays legal moves and arrows originate on occupied squares", () => {
-  const { Chess } = require("../vendor/chess-0.13.4.js");
+  const { Chess } = require("../vendor/chess.js");
   for (const card of deck.cards) {
     const game = new Chess();
     for (const san of card.moves) assert.ok(game.move(san));
@@ -63,7 +63,7 @@ test("every diagram replays legal moves and arrows originate on occupied squares
 });
 
 test("each suggested move can be chosen by its piece or target", () => {
-  const { Chess } = require("../vendor/chess-0.13.4.js");
+  const { Chess } = require("../vendor/chess.js");
   for (const card of deck.cards) {
     const game = new Chess();
     card.moves.forEach(move => game.move(move));
