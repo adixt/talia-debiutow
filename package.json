@@ -9,6 +9,6 @@
     "sync:chess": "node _tests/sync-chess.cjs"
   },
   "dependencies": {
-    "chess.js": "0.13.4"
+    "chess.js": "1.4.0"
   }
 }
