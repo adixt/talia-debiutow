@@ -44,7 +44,39 @@ function arrow(from, to, flip, kind) {
   </g>`;
 }
 
-export function diagram(card, option, reversed = false, visible = true) {
+// Group by both endpoints: one piece may have several moves, and two
+// pieces may be able to capture on the same square.
+function candidates(game, card, flip, pending) {
+  const moves = card.choices.map(({ move }) => {
+    const legal = game.move(move);
+    if (!legal) throw new Error(move);
+    game.undo();
+    return legal;
+  });
+  const targets = new Map();
+  let marks = "", controls = "";
+  moves.forEach(({ from, to }, index) => {
+    const active = !pending || pending === from || pending === to;
+    if (active) marks += arrow(from, to, flip, "candidate");
+    for (const square of [from, to]) {
+      if (!targets.has(square)) targets.set(square, []);
+      targets.get(square).push(index);
+    }
+  });
+  for (const [square, indices] of targets) {
+    const [x, y] = point(square, flip);
+    const isSource = moves[indices[0]].from === square;
+    const match = indices.some(i => [moves[i].from, moves[i].to].includes(pending));
+    const state = square === pending ? "selected" : match ? "related" : "";
+    const names = indices.map(i => card.choices[i].label || card.choices[i].description);
+    controls += `<button type="button" class="pick ${isSource ? "source" : "destination"} ${state}"
+      style="left:${x/384*100}%;top:${y/384*100}%" data-pick="${square}" data-options="${indices.join(" ")}"
+      aria-label="${isSource ? "Figura" : "Pole"} ${square}, ${names.join(", ")}"></button>`;
+  }
+  return { marks, controls };
+}
+
+export function diagram(card, option, reversed = false, visible = true, pending = "") {
   const game = new Chess();
   for (const move of card.moves) {
     if (!game.move(move)) throw new Error(move);
@@ -74,6 +106,10 @@ export function diagram(card, option, reversed = false, visible = true) {
         fill="${white ? "#fffdf6" : "#19272c"}" color="${white ? "#15272a" : "#f4e8cc"}"/>`;
     }
   }
+  let controls = "";
+  if (!move) {
+    ({ marks, controls } = candidates(game, card, flip, pending));
+  }
   if (move && visible) {
     marks += arrow(move.from, move.to, flip, "played");
     labels.push(`Ruch ${move.from}–${move.to}`);
@@ -88,5 +124,5 @@ export function diagram(card, option, reversed = false, visible = true) {
   return `<svg viewBox="0 0 384 384" role="img" aria-label="${title}" data-fen="${game.fen()}">
     <defs>${Object.entries(silhouettes).map(symbol).join("")}</defs>
     ${squares}${pieces}${marks}
-  </svg>`;
+  </svg>${controls}`;
 }

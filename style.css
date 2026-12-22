@@ -518,7 +518,7 @@ h1 {
   color: #f53739;
 }
 
-.arrow:not(.played) path:not(:last-child) {
+.arrow:is(.idea, .reply) path:not(:last-child) {
   stroke-dasharray: 6 3;
 }
 
@@ -633,4 +633,44 @@ h1 {
   .fade {
     animation: none;
   }
+}
+
+#board {
+  position: relative;
+}
+
+#boardHint {
+  text-align: center;
+  font-size: 13px;
+  color: var(--gold);
+}
+
+.pick {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 12%;
+}
+
+.pick.source {
+  box-shadow: inset 0 0 0 2px #ffc342;
+  background: #ffbe251c;
+}
+
+.pick.related,
+.pick.selected,
+.pick:focus-visible,
+.pick:hover {
+  background: #ffcd534a;
+  box-shadow: inset 0 0 0 3px #ffd65a, inset 0 0 0 4px #62471c;
+  outline: none;
+}
+
+.choice.suggested {
+  color: var(--gold);
+  border-color: var(--gold);
+  background: #e5c27b15;
 }

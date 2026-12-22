@@ -1,4 +1,4 @@
-import { diagram } from "./board.js?v=5";
+import { diagram } from "./board.js?v=6";
 
 let cards = [];
 let remaining = [];
@@ -121,8 +121,10 @@ function render(i) {
         <div id="board">${diagram(c)}</div>
         <div class="board-tools">
           <button id="flip" type="button">↻ Obróć</button>
+          <button id="backToMoves" type="button" hidden>Wróć do wyboru</button>
           <button id="toggle" type="button" aria-pressed="true" hidden>Ukryj strzałki</button>
         </div>
+        <div id="boardHint">Kliknij figurę lub pole na końcu złotej strzałki.</div>
         <div id="legend" hidden>
           <span>Ruch</span><span>Plan / obrona</span><span>Przeciwnik</span>
         </div>
@@ -135,8 +137,16 @@ function render(i) {
 
   let reversed = false;
   let visible = true;
+  let pending = "";
+  const buttons = document.querySelectorAll(".choice");
+  const hint = $("boardHint").textContent;
+  function highlight(indices) {
+    buttons.forEach((button, index) => button.classList.toggle("suggested", indices.includes(index)));
+  }
   function refreshBoard() {
-    $("board").innerHTML = diagram(c, c.choices[choice], reversed, visible);
+    $("board").innerHTML = diagram(c, c.choices[choice], reversed, visible, pending);
+    $("boardHint").hidden = choice >= 0;
+    $("backToMoves").hidden = choice < 0;
     $("legend").hidden = !visible || choice < 0;
     $("toggle").hidden = choice < 0;
     $("toggle").setAttribute("aria-pressed", String(visible));
@@ -151,22 +161,44 @@ function render(i) {
     refreshBoard();
   };
 
-  document.querySelectorAll(".choice").forEach((b) => {
-    b.onclick = () => {
-      choice = Number(b.dataset.choice);
+  function select(index) {
+    choice = index;
+    pending = "";
+    highlight([]);
+    buttons.forEach((button, k) => {
+      button.classList.toggle("active", k === choice);
+      button.setAttribute("aria-pressed", String(k === choice));
+    });
+    visible = true;
+    refreshBoard();
+    const option = c.choices[choice];
+    $("chosen").textContent = option ? `Wybrano: ${num}${pl(option.move)}` : "";
+    $("plan").textContent = option?.plan || "";
+    $("boardHint").textContent = hint;
+  }
 
-      document.querySelectorAll(".choice").forEach((x, k) => {
-        x.classList.toggle("active", k === choice);
-        x.setAttribute("aria-pressed", String(k === choice));
-      });
-
-      visible = true;
-      refreshBoard();
-      const option = c.choices[choice];
-      $("chosen").textContent = `Wybrano: ${num}${pl(option.move)}`;
-      $("plan").textContent = option.plan || "";
-    };
+  buttons.forEach((button, index) => {
+    button.onclick = () => select(index);
   });
+  $("backToMoves").onclick = () => select(-1);
+  $("board").onclick = (event) => {
+    const pick = event.target.closest("[data-pick]");
+    if (!pick) return;
+    const indices = pick.dataset.options.split(" ").map(Number);
+    if (indices.length === 1) {
+      select(indices[0]);
+      return;
+    }
+    pending = pending === pick.dataset.pick ? "" : pick.dataset.pick;
+    highlight(pending ? indices : []);
+    $("boardHint").textContent = !pending ? hint : pick.classList.contains("source")
+      ? "Wybierz podświetlone pole docelowe."
+      : "Wybierz figurę, którą chcesz bić.";
+    refreshBoard();
+    if (event.detail === 0) {
+      $("board").querySelector(".related, .selected")?.focus();
+    }
+  };
 
   counter();
   renderList();

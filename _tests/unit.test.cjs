@@ -61,3 +61,23 @@ test("every diagram replays legal moves and arrows originate on occupied squares
     }
   }
 });
+
+test("each suggested move can be chosen by its piece or target", () => {
+  const { Chess } = require("../vendor/chess-0.13.4.js");
+  for (const card of deck.cards) {
+    const game = new Chess();
+    card.moves.forEach(move => game.move(move));
+    const html = context.diagram(card);
+    const picks = new Map([...html.matchAll(/data-pick="(\w+)" data-options="([\d ]+)"/g)]
+      .map(([, square, ids]) => [square, ids.split(" ").map(Number)]));
+    assert.equal(html.match(/class="arrow candidate"/g).length, card.choices.length);
+    card.choices.forEach(({ move }, index) => {
+      const { from, to } = game.move(move);
+      game.undo();
+      assert.ok(html.includes(`data-arrow="${from}${to}"`));
+      assert.ok(picks.get(from).includes(index));
+      assert.ok(picks.get(to).includes(index));
+      assert.ok(picks.get(from).length === 1 || picks.get(to).length === 1);
+    });
+  }
+});
