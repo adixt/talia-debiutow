@@ -1,3 +1,5 @@
+import { diagram } from "./board.js?v=5";
+
 let cards = [];
 let remaining = [];
 
@@ -88,8 +90,9 @@ function render(i) {
 
   $("stage").innerHTML = `
     <div class="result fade">
-      ${face(c)}
-      <div>
+      <div class="summary">
+        ${face(c)}
+        <div>
         <div class="meta">ECO ${c.eco}</div>
         <h1>${c.name}</h1>
         <div class="moves">
@@ -104,6 +107,9 @@ function render(i) {
             <tbody>${rows}</tbody>
           </table>
         </div>
+        </div>
+      </div>
+      <div class="selection">
         <div class="next">
           Teraz ruch ${white ? "białych ♔" : "czarnych ♚"} — wybierz jeden:
         </div>
@@ -111,11 +117,39 @@ function render(i) {
           ${c.choices.map((option, k) => choiceButton(option, k, num)).join("")}
         </div>
       </div>
+      <div class="visual">
+        <div id="board">${diagram(c)}</div>
+        <div class="board-tools">
+          <button id="flip" type="button">↻ Obróć</button>
+          <button id="toggle" type="button" aria-pressed="true" hidden>Ukryj strzałki</button>
+        </div>
+        <div id="legend" hidden>
+          <span>Ruch</span><span>Plan / obrona</span><span>Przeciwnik</span>
+        </div>
+      </div>
       <div class="feedback" aria-live="polite" aria-atomic="true">
         <div class="chosen" id="chosen"></div>
         <p class="plan" id="plan"></p>
       </div>
     </div>`;
+
+  let reversed = false;
+  let visible = true;
+  function refreshBoard() {
+    $("board").innerHTML = diagram(c, c.choices[choice], reversed, visible);
+    $("legend").hidden = !visible || choice < 0;
+    $("toggle").hidden = choice < 0;
+    $("toggle").setAttribute("aria-pressed", String(visible));
+    $("toggle").textContent = visible ? "Ukryj strzałki" : "Pokaż strzałki";
+  }
+  $("flip").onclick = () => {
+    reversed = !reversed;
+    refreshBoard();
+  };
+  $("toggle").onclick = () => {
+    visible = !visible;
+    refreshBoard();
+  };
 
   document.querySelectorAll(".choice").forEach((b) => {
     b.onclick = () => {
@@ -126,6 +160,8 @@ function render(i) {
         x.setAttribute("aria-pressed", String(k === choice));
       });
 
+      visible = true;
+      refreshBoard();
       const option = c.choices[choice];
       $("chosen").textContent = `Wybrano: ${num}${pl(option.move)}`;
       $("plan").textContent = option.plan || "";

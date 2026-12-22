@@ -6,10 +6,10 @@ function app(fetch, timers = {}) {
   const get = id => elements[id] ??= { value: "" };
   get("draw").disabled = get("catalog").hidden = true;
   const context = vm.createContext({
-    fetch, console, AbortController, setTimeout, clearTimeout, ...timers,
+    diagram: require("../board.js").diagram, fetch, console, AbortController, setTimeout, clearTimeout, ...timers,
     document: { getElementById: get, querySelectorAll: () => [] },
   });
-  const ready = vm.runInContext(fs.readFileSync("script.js", "utf8"), context);
+  const ready = vm.runInContext(fs.readFileSync("script.js", "utf8").replace(/^import .*;/, ""), context);
   return { get, ready, context };
 }
 

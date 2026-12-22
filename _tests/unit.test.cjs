@@ -37,3 +37,27 @@ test("every continuation has a distinct, concise plan on its card", () => {
     }
   }
 });
+
+test("every diagram replays legal moves and arrows originate on occupied squares", () => {
+  const { Chess } = require("../vendor/chess-0.13.4.js");
+  for (const card of deck.cards) {
+    const game = new Chess();
+    for (const san of card.moves) assert.ok(game.move(san));
+    for (const option of card.choices) {
+      const move = game.move(option.move);
+      assert.ok(move);
+      const html = context.diagram(card, option);
+      assert.ok(html.includes(`data-fen="${game.fen()}"`));
+      assert.ok(html.includes(`class="arrow played" data-arrow="${move.from + move.to}"`));
+      assert.ok(option.arrows.length);
+      for (const pair of option.arrows) {
+        assert.match(pair, /^[a-h][1-8][a-h][1-8]$/);
+        const piece = game.get(pair.slice(0, 2));
+        assert.ok(piece);
+        const kind = piece.color === move.color ? "idea" : "reply";
+        assert.ok(html.includes(`class="arrow ${kind}" data-arrow="${pair}"`));
+      }
+      game.undo();
+    }
+  }
+});

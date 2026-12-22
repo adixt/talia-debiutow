@@ -36,7 +36,7 @@ jobs:
           SITE_URL: https://adixt.github.io/talia-debiutow/
         run: |
           matches_release() {
-            for file in index.html script.js style.css debiuty.json; do
+            for file in index.html board.js vendor/chess-0.13.4.js script.js style.css debiuty.json; do
               curl -fsS --max-time 10 "${SITE_URL}${file}?rev=${GITHUB_SHA}" |
                 cmp -s "$file" - || return 1
             done
