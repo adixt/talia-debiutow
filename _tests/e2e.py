@@ -5,8 +5,24 @@ import threading
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 from shutil import copy
 from playwright.sync_api import sync_playwright, expect
+
+
+def check_lichess(page, color):
+    fen = page.locator("#board svg").get_attribute("data-fen")
+    analysis = page.locator("#analysis")
+    play = page.locator("#play")
+    for link in (analysis, play):
+        expect(link).to_be_visible()
+        expect(link).to_have_attribute("target", "_blank")
+    expect(analysis).to_have_attribute("href", f"https://lichess.org/analysis/{fen.replace(' ', '_')}?color={color}")
+    url = urlsplit(play.get_attribute("href"))
+    assert (url.scheme, url.netloc, url.path, url.fragment) == ("https", "lichess.org", "/", "ai")
+    assert parse_qs(url.query) == {
+        "fen": [fen], "color": [color], "minutesPerSide": ["10"], "increment": ["2"]
+    }
 
 
 def check(page, url):
@@ -27,6 +43,7 @@ def check(page, url):
     expect(board).to_be_visible()
     expect(board.locator("use")).to_have_count(32)
     expect(board.locator(".candidate")).to_have_count(4)
+    check_lichess(page, "white")
     plan = page.locator("#plan")
     expect(plan).to_be_hidden()
     page.locator('[data-pick="f2"]').click()
@@ -37,8 +54,10 @@ def check(page, url):
     expect(board.locator(".played")).to_have_attribute("data-arrow", "f2f4")
     expect(board.locator(".reply")).to_have_attribute("data-arrow", "c7c5")
     expect(board.locator(".idea")).to_have_count(2)
+    check_lichess(page, "white")
     page.locator("#flip").click()
     expect(board.locator('[data-square="f4"]')).to_have_attribute("x", "96")
+    check_lichess(page, "black")
     page.locator("#toggle").click()
     expect(board.locator(".arrow")).to_have_count(0)
     expect(plan).to_be_visible()
@@ -51,6 +70,7 @@ def check(page, url):
     expect(plan).to_contain_text("Skoczek wzmacnia d4")
     expect(plan).not_to_contain_text("Pion f4")
     page.locator("#backToMoves").click()
+    check_lichess(page, "black")
     expect(plan).to_be_hidden()
     expect(page.locator(".choice.active")).to_have_count(0)
     page.locator('[data-pick="f3"]').click()

@@ -118,7 +118,7 @@ function render(i) {
         </div>
       </div>
       <div class="visual">
-        <div id="board">${diagram(c)}</div>
+        <div id="board"></div>
         <div class="board-tools">
           <button id="flip" type="button">↻ Obróć</button>
           <button id="backToMoves" type="button" hidden>Wróć do wyboru</button>
@@ -127,6 +127,11 @@ function render(i) {
         <div id="boardHint">Kliknij figurę lub pole na końcu złotej strzałki.</div>
         <div id="legend" hidden>
           <span>Ruch</span><span>Plan / obrona</span><span>Przeciwnik</span>
+        </div>
+        <div class="lichess">
+          <a id="analysis" target="_blank" rel="noopener noreferrer">Analizuj na Lichess ↗</a>
+          <a id="play" target="_blank" rel="noopener noreferrer">Graj z komputerem ↗</a>
+          <div><strong id="player"></strong> · Towarzyska 10+2 · Zalecany poziom 1</div>
         </div>
       </div>
       <div class="feedback" aria-live="polite" aria-atomic="true">
@@ -145,6 +150,13 @@ function render(i) {
   }
   function refreshBoard() {
     $("board").innerHTML = diagram(c, c.choices[choice], reversed, visible, pending);
+    const fen = $("board").firstElementChild.dataset.fen;
+    const asWhite = white !== reversed;
+    const color = asWhite ? "white" : "black";
+    $("player").textContent = asWhite ? "Grasz białymi" : "Grasz czarnymi";
+    $("analysis").href = `https://lichess.org/analysis/${fen.replaceAll(" ", "_")}?color=${color}`;
+    const params = new URLSearchParams({ fen, color, minutesPerSide: 10, increment: 2 });
+    $("play").href = `https://lichess.org/?${params}#ai`;
     $("boardHint").hidden = choice >= 0;
     $("backToMoves").hidden = choice < 0;
     $("legend").hidden = !visible || choice < 0;
@@ -152,6 +164,7 @@ function render(i) {
     $("toggle").setAttribute("aria-pressed", String(visible));
     $("toggle").textContent = visible ? "Ukryj strzałki" : "Pokaż strzałki";
   }
+  refreshBoard();
   $("flip").onclick = () => {
     reversed = !reversed;
     refreshBoard();
