@@ -1,6 +1,10 @@
 {
   "name": "talia-debiutow",
   "private": true,
+  "type": "module",
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "sync:chess": "node _tests/sync-chess.cjs"
   },
